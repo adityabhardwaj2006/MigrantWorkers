@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Appointment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F6F7FB">
+
+        <!-- Top Bar -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:background="@drawable/topbar">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/title_appointments"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="40dp"
+                    android:gravity="center"
+                    android:text="@string/appointments_title"
+                    android:textColor="#FFF"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.497"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.0" />
+
+                <ImageView
+                    android:id="@+id/calendar_icon"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="80dp"
+                    android:layout_marginEnd="16dp"
+                    android:src="@drawable/doctorappointment"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </FrameLayout>
+
+        <!-- Appointments List -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="18dp"
+                android:paddingBottom="24dp"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:orientation="vertical">
+
+                <!-- Card 1 - Shradha -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardCornerRadius="22dp"
+                    app:cardElevation="3dp"
+                    android:backgroundTint="#FFF9DE">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="12dp">
+
+                        <ImageView
+                            android:id="@+id/img_shradha"
+                            android:layout_width="83dp"
+                            android:layout_height="126dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/appointmentwomen2" />
+
+                        <LinearLayout
+                            android:layout_width="296dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_patient_shradha"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/patient_shradha"
+                                android:textColor="#171717"
+                                android:textSize="19sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tv_followup_shradha"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="3dp"
+                                android:text="@string/follow_up"
+                                android:textColor="#535353"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:id="@+id/tv_datetime_shradha"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/shradha_datetime"
+                                android:textColor="#2D2D2D"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/tv_status_shradha"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/in_present"
+                                android:textColor="#2D2D2D"
+                                android:textSize="15sp" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="7dp"
+                                android:orientation="horizontal">
+
+                                <Button
+                                    android:id="@+id/btn_accept_shradha"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_gravity="center"
+                                    android:layout_marginEnd="10dp"
+                                    android:backgroundTint="#22C55E"
+                                    android:minWidth="90dp"
+                                    android:text="@string/accept"
+                                    android:textAllCaps="false"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="15sp" />
+
+                                <Button
+                                    android:id="@+id/btn_reject_shradha"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_gravity="center"
+                                    android:backgroundTint="#EF4444"
+                                    android:minWidth="90dp"
+                                    android:text="@string/reject"
+                                    android:textAllCaps="false"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="15sp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card 2 - Mohan -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardCornerRadius="22dp"
+                    app:cardElevation="3dp"
+                    android:backgroundTint="#FFF9DE">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="12dp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:id="@+id/img_mohan"
+                            android:layout_width="83dp"
+                            android:layout_height="126dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/patientm2" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/tv_patient_mohan"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/patient_mohan"
+                                android:textStyle="bold"
+                                android:textColor="#171717"
+                                android:textSize="19sp" />
+
+                            <TextView
+                                android:id="@+id/tv_followup_mohan"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/follow_up"
+                                android:textColor="#535353"
+                                android:textSize="16sp"
+                                android:layout_marginBottom="3dp" />
+
+                            <TextView
+                                android:id="@+id/tv_datetime_mohan"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/mohan_datetime"
+                                android:textSize="15sp"
+                                android:textColor="#2D2D2D"/>
+
+                            <TextView
+                                android:id="@+id/tv_status_mohan"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/video_call"
+                                android:textSize="15sp"
+                                android:textColor="#2D2D2D"/>
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_marginTop="7dp">
+
+                                <Button
+                                    android:id="@+id/btn_accept_mohan"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_gravity="center"
+                                    android:layout_marginEnd="10dp"
+                                    android:backgroundTint="#22C55E"
+                                    android:minWidth="90dp"
+                                    android:text="@string/accept"
+                                    android:textAllCaps="false"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="15sp" />
+
+                                <Button
+                                    android:id="@+id/btn_reject_mohan"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:layout_gravity="center"
+                                    android:backgroundTint="#EF4444"
+                                    android:minWidth="90dp"
+                                    android:text="@string/reject"
+                                    android:textAllCaps="false"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="15sp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card 3 - Georgia -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardCornerRadius="22dp"
+                    app:cardElevation="3dp"
+                    android:backgroundTint="#E0FAF0">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="12dp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:id="@+id/img_georgia"
+                            android:layout_width="83dp"
+                            android:layout_height="126dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/appintmentwomen3" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/tv_patient_georgia"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/patient_georgia"
+                                android:textStyle="bold"
+                                android:textColor="#171717"
+                                android:textSize="19sp" />
+
+                            <TextView
+                                android:id="@+id/tv_followup_georgia"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/follow_up"
+                                android:textColor="#535353"
+                                android:textSize="16sp"
+                                android:layout_marginBottom="3dp" />
+
+                            <TextView
+                                android:id="@+id/tv_datetime_georgia"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/georgia_datetime"
+                                android:textSize="15sp"
+                                android:textColor="#2D2D2D"/>
+
+                            <TextView
+                                android:id="@+id/tv_status_georgia"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/video_call"
+                                android:textSize="15sp"
+                                android:textColor="#2D2D2D"/>
+                            <TextView
+                                android:id="@+id/tv_completed_georgia"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✔ Completed"
+                                android:textSize="15sp"
+                                android:textColor="#167454"
+                                android:textStyle="bold"
+                                android:layout_marginTop="2dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Card 4 - Satyam -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="14dp"
+                    app:cardCornerRadius="22dp"
+                    app:cardElevation="3dp"
+                    android:backgroundTint="#E0FAF0">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="12dp"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:id="@+id/img_satyam"
+                            android:layout_width="83dp"
+                            android:layout_height="126dp"
+                            android:layout_marginEnd="10dp"
+                            android:src="@drawable/patientm5" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:id="@+id/tv_patient_satyam"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/patient_satyam"
+                                android:textStyle="bold"
+                                android:textColor="#171717"
+                                android:textSize="19sp" />
+
+                            <TextView
+                                android:id="@+id/tv_followup_satyam"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/follow_up"
+                                android:textColor="#535353"
+                                android:textSize="16sp"
+                                android:layout_marginBottom="3dp" />
+
+                            <TextView
+                                android:id="@+id/tv_datetime_satyam"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/satyam_datetime"
+                                android:textSize="15sp"
+                                android:textColor="#2D2D2D"/>
+
+                            <TextView
+                                android:id="@+id/tv_status_satyam"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/in_present"
+                                android:textSize="15sp"
+                                android:textColor="#2D2D2D"/>
+                            <TextView
+                                android:id="@+id/tv_completed_satyam"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✔ Completed"
+                                android:textSize="15sp"
+                                android:textColor="#167454"
+                                android:textStyle="bold"
+                                android:layout_marginTop="2dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>

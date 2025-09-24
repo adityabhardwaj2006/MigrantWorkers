@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <resources>
+        <string name="app_name">ഹെൽത്ത്‌ലിങ്ക്</string>
+        <string name="app_tagline">നിങ്ങളുടെ പോർട്ടബിൾ ആരോഗ്യ റെക്കോർഡ് സിസ്റ്റം</string>
+        <string name="choose_language">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+        <string name="login_doctor">ഡോക്ടർ ആയി ലോഗിൻ ചെയ്യുക</string>
+        <string name="login_user">തൊഴിലാളിയായി ലോഗിൻ ചെയ്യുക</string>
+        <string name="doctor_icon_desc">ഡോക്ടർ ഐക്കൺ</string>
+        <string name="user_icon_desc">ഉപയോക്തൃ ഐക്കൺ</string>
+    <string name="email_or_phone">ഇമെയിൽ അല്ലെങ്കിൽ ഫോൺ</string>
+    <string name="password">പാസ്‌വേഡ്</string>
+    <string name="forgot_password">പാസ്‌വേഡ് മറന്നോ?</string>
+    <string name="login">ലോഗിൻ</string>
+
+    <!-- Titles -->
+    <string name="appointments_title">അപ്പോയിന്റ്മെന്റുകൾ</string>
+
+    <!-- Patient Names -->
+    <string name="patient_shradha">ശ്രദ്ധ</string>
+    <string name="patient_mohan">മോഹൻ</string>
+    <string name="patient_georgia">ജോർജിയ ക്വിൻ</string>
+    <string name="patient_satyam">സത്യം</string>
+
+    <!-- Common Labels -->
+    <string name="follow_up">ഫോളോ-അപ്</string>
+    <string name="accept">അംഗീകരിക്കുക</string>
+    <string name="reject">റദ്ദാക്കുക</string>
+    <string name="in_present">പ്രസന്റിൽ</string>
+    <string name="video_call">വീഡിയോ കോളി</string>
+    <string name="completed">സമാപ്തി</string>
+
+    <!-- Date/Time -->
+    <string name="shradha_datetime">📅 സെപ്റ്റംബർ 8 | 6pm</string>
+    <string name="mohan_datetime">📅 ഇന്ന് | 5:30pm</string>
+    <string name="georgia_datetime">📅 ഇന്ന് | 5:30pm</string>
+    <string name="satyam_datetime">📅 ഇന്ന് | 5:30pm</string>
+
+    <string name="sign_up">സൈൻ അപ്പ്</string>
+    <string name="app_logo">ആപ്പ് ലോഗോ</string>
+    <string name="or_login_with">അഥവാ ലോഗിൻ ചെയ്യുക</string>
+        <string name="hint_aadhaar">ആധാർ നമ്പർ</string>
+        <string name="hint_email">ഇമെയിൽ</string>
+        <string name="hint_phone">ഫോൺ നമ്പർ</string>
+        <string name="hint_password">പാസ്‌വേഡ്</string>
+        <string name="btn_sign_up">സൈൻ അപ്പ്</string>
+        <string name="text_already_account">ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ?</string>
+        <string name="btn_sign_in">സൈൻ ഇൻ</string>
+    <string-array name="specializations">
+        <item>അല്ലർജിസ്റ്റ് / ഇമ്മ്യൂനോളജിസ്റ്റ്</item>
+        <item>ആനസ്തെസിയോളജിസ്റ്റ്</item>
+        <item>കാര്ഡിയോളജിസ്റ്റ്</item>
+        <item>കാര്ഡിയോതോറാസിക് സർജൻ</item>
+        <item>ഡെന്റിസ്റ്റ്</item>
+        <item>ഡർമറ്റോളജിസ്റ്റ്</item>
+        <item>എൻഡോക്രൈനോളജിസ്റ്റ്</item>
+        <item>ഇഎൻടി സ്പെഷ്യലിസ്റ്റ് (ഒട്ടോളാരിങോളജിസ്റ്റ്)</item>
+        <item>ഗാസ്റ്റ്രോഎന്ററോളജിസ്റ്റ്</item>
+        <item>ജനറൽ ഫിസിഷ്യൻ</item>
+        <item>ജനറൽ സർജൻ</item>
+        <item>ജീരിയാട്രിഷ്യൻ</item>
+        <item>ഗൈനക്കോളജിസ്റ്റ് / ഒബ്സ്ടെട്രിഷ്യൻ</item>
+        <item>ഹീമറ്റോളജിസ്റ്റ്</item>
+        <item>ഹെപ്പാറ്റോളജിസ്റ്റ്</item>
+        <item>ഇൻഫെക്ഷ്യസ് ഡിസീസ് സ്പെഷ്യലിസ്റ്റ്</item>
+        <item>നെഫ്രോളജിസ്റ്റ്</item>
+        <item>ന്യൂറോളജിസ്റ്റ്</item>
+        <item>ന്യൂറോസർജൻ</item>
+        <item>ഓങ്കോളജിസ്റ്റ്</item>
+        <item>ഓഫ്താൽമോളജിസ്റ്റ്</item>
+        <item>ഓർത്തോപെഡിക് സർജൻ</item>
+        <item>പീഡിയാട്രിഷ്യൻ</item>
+        <item>പ്ലാസ്റ്റിക് സർജൻ</item>
+        <item>സൈക്ക്യാട്രിസ്റ്റ്</item>
+        <item>പൾമൊണോളജിസ്റ്റ്</item>
+        <item>റേഡിയോളജിസ്റ്റ്</item>
+        <item>റ്യൂമറ്റോളജിസ്റ്റ്</item>
+        <item>സ്പോർട്സ് മെഡിസിൻ സ്പെഷ്യലിസ്റ്റ്</item>
+        <item>യുറോളജിസ്റ്റ്</item>
+        <item>വാസ്കുലർ സർജൻ</item>
+    </string-array>
+
+    <string name="app_icon">ആപ്പ് ഐകോൺ</string>
+    <string name="hint_full_name">പൂർണ പേര്</string>
+    <string name="hint_medical_reg">മെഡിക്കൽ രജിസ്ട്രേഷൻ നമ്പർ</string>
+    <string name="hint_specialization">വിശേഷത</string>
+    <string name="signup">സൈൻ അപ്പ്</string>
+    <string name="already_have_account">ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ?</string>
+    <string name="sign_in">സൈൻ ഇൻ</string>
+
+    <!-- Header -->
+    <string name="consult_doctor">ഡോക്ടറെ കാണുക</string>
+    <string name="find_specialist">നിങ്ങളുടെ വിദഗ്ധനെ എളുപ്പത്തിൽ കണ്ടെത്തുക</string>
+    <string name="search_hint">ഡോക്ടർമാർ, ലക്ഷണങ്ങൾ ശോധനം ചെയ്യുക...</string>
+
+    <!-- Doctor categories -->
+    <string name="general_doctor">സാധാരണ ഡോക്ടർ</string>
+    <string name="eye_specialist">കണ്ണ് വിദഗ്ധൻ</string>
+    <string name="dentist">ദന്തവൈദ്യൻ</string>
+    <string name="orthopedic">ഓർത്തോപീഡിക്</string>
+    <string name="child_care">കുട്ടികളുടെ&#10;പരിപാലനം</string>
+    <string name="elderly_care">മുതിർന്നവരുടെ&#10;പരിപാലനം</string>
+    <string name="cardiologist">ഹൃദ്രോഗ വിദഗ്ധൻ</string>
+    <string name="neurologist">സ്നായു വിദഗ്ധൻ</string>
+
+    <!-- Sections -->
+    <string name="find_doctor_problem">നിങ്ങളുടെ പ്രശ്നത്തിന് ഡോക്ടറെ കണ്ടെത്തുക</string>
+    <string name="recent_consults">സമീപകാല ഉപദേശങ്ങൾ</string>
+    <string name="see_all">എല്ലാം കാണുക ›</string>
+    <string name="recommended_for_you">നിങ്ങൾക്ക് ശുപാർശ ചെയ്തത്</string>
+    <string name="verified_text">എല്ലാ ഡോക്ടർമാരും സ്ഥിരീകരിച്ചവരാണ് – നിങ്ങളുടെ ആരോഗ്യം ഒരു ടാപ്പിൽ മാത്രം.</string>
+    <string name="new_consult">പുതിയ ഉപദേശം</string>
+
+    <!-- Recent doctors -->
+    <string name="doc1_name">ഡോ. രാകേഷ് ശർമ</string>
+    <string name="doc1_specialization">സാധാരണ വൈദ്യൻ</string>
+    <string name="doc1_lastconsult">അന്തിമ ഉപദേശം: 01 സെപ്റ്റംബർ 2025</string>
+
+    <string name="doc2_name">ഡോ. മീര നായർ</string>
+    <string name="doc2_specialization">ശിശു വൈദ്യൻ</string>
+    <string name="doc2_lastconsult">അന്തിമ ഉപദേശം: 20 ഓഗസ്റ്റ് 2025</string>
+
+    <!-- Recommended doctors -->
+    <string name="rec1_name">ഡോ. രാജ്</string>
+    <string name="rec1_specialization">ദന്തവൈദ്യൻ</string>
+
+    <string name="rec2_name">ഡോ. അനു</string>
+    <string name="rec2_specialization">സാധാരണ ഡോക്ടർ</string>
+
+    <string name="rec3_name">ഡോ. ദേവ്</string>
+    <string name="rec3_specialization">കണ്ണ് വിദഗ്ധൻ</string>
+
+    <string name="welcome">സ്വാഗതം</string>
+    <string name="username">രാജേഷ് 👋</string>
+    <string name="search_hint2">ഡോക്ടർമാർ, പരിശോധനകൾ, അല്ലെങ്കിൽ റെക്കോർഡുകൾ തിരയുക...</string>
+
+    <string name="categories">വിഭാഗങ്ങൾ</string>
+    <string name="book_lab_test">ലാബ് ടെസ്റ്റ് ബുക്ക് ചെയ്യുക</string>
+    <string name="medicines">മരുന്നുകൾ</string>
+    <string name="health_plans">ആരോഗ്യ പദ്ധതികൾ</string>
+    <string name="vaccination">റോഗപ്രതിരോധ കുത്തിവയ്പ്</string>
+    <string name="emergency">അടിയന്തരാവസ്ഥ</string>
+
+    <string name="upcoming_events">വരാനിരിക്കുന്ന സർക്കാർ പരിപാടികൾ</string>
+    <string name="free_health_camp">സൗജന്യ ഹെൽത്ത് ക്യാമ്പ്\nഈ ആഴ്ച – ഇന്ന് തന്നെ ചേരൂ!</string>
+    <string name="vaccination_drive">റോഗപ്രതിരോധ ക്യാമ്പ്\nഅടുത്ത ആഴ്ച!</string>
+    <string name="get_dose">നിങ്ങളുടെ ഡോസ് സമയത്ത് നേടുക</string>
+
+    <string name="recent_records">സമീപകാല റെക്കോർഡുകൾ</string>
+    <string name="prescription">മരുന്ന് പത്രിക</string>
+    <string name="appointment">അപ്പോയിന്റ്മെന്റ്</string>
+
+    <string name="doctor_sharma">ഡോ. ശർമ</string>
+    <string name="doctor_menon">ഡോ. മേനോൻ</string>
+    <string name="prescription_details">12 ഓഗസ്റ്റ് 2025 | ജനറൽ മെഡിസിൻ</string>
+    <string name="appointment_details">02 ഓഗസ്റ്റ് 2025 | ഓർത്തോപീഡിക്സ്</string>
+
+    <string name="health_reminders">ആരോഗ്യ ഓർമ്മപ്പെടുത്തലുകൾ</string>
+    <string name="reminder_bp">രക്തസമ്മർദ്ദ മരുന്ന് വീണ്ടും വാങ്ങണം</string>
+    <string name="reminder_checkup">സാമാന്യ പരിശോധന പൂർത്തിയായി – 01 സെപ്റ്റംബർ</string>
+    <string name="reminder_polio">പോളിയോ ബൂസ്റ്റർ ഡോസ് 15 സെപ്റ്റംബർ</string>
+
+    <string name="book_slot">ഇന്ന് തന്നെ നിങ്ങളുടെ സ്ലോട്ട് ബുക്ക് ചെയ്യുക</string>
+
+
+
+    <string name="welcome_text">സ്വാഗതം</string>
+    <string name="username_text">ഡോ. രാജ്‍വീർ 👋</string>
+    <string name="search_hint3">ഡോക്ടർമാർ, ടെസ്റ്റുകൾ, അല്ലെങ്കിൽ റെക്കോർഡുകൾ തിരയൂ...</string>
+
+    <string name="categories_label">വിഭാഗങ്ങൾ</string>
+    <string name="prescriptions_text">മരുന്ന് രേഖകൾ</string>
+    <string name="reports_text">റിപ്പോർട്ടുകൾ</string>
+    <string name="health_updates_text">ആരോഗ്യ അപ്‌ഡേറ്റുകൾ</string>
+    <string name="emergency_alerts_text">ആപത് അറിയിപ്പുകൾ</string>
+
+    <string name="upcoming_appointments">വരാനിരിക്കുന്ന നിയമനങ്ങൾ</string>
+    <string name="appointment1_name">രേമ ശർമ്മ</string>
+    <string name="appointment1_time">ഇന്ന് | വൈകുന്നേരം 5:30</string>
+    <string name="appointment1_mode">വീഡിയോ കോൾ</string>
+
+    <string name="appointment2_name">ഡോ. അജയ് മേനോൻ</string>
+    <string name="appointment2_time">നാളെ | രാവിലെ 10:00</string>
+    <string name="appointment2_mode">നെരിട്ട്</string>
+
+    <string name="appointment3_name">പ്രിയ വർമ്മ</string>
+    <string name="appointment3_time">തിങ്കൾ | ഉച്ചയ്ക്ക് 2:45</string>
+    <string name="appointment3_mode">വീട്ടിലെ സന്ദർശനം</string>
+
+    <string name="health_updates_title">ആരോഗ്യ അപ്‌ഡേറ്റുകൾ</string>
+    <string name="health_updates_status">1 വരാനിരിക്കുന്നത് | 2 അടിയന്തിരം | 1 പൂർത്തിയായി</string>
+
+    <string name="health_update1_text">ടീകദാന പരിപാടി – സെപ്റ്റംബർ 12, കൊച്ചി</string>
+    <string name="health_update1_status">സ്ഥിതി: അടിയന്തിരം</string>
+
+    <string name="health_update2_text">സെപ്റ്റംബർ 10ന് മുമ്പ് രോഗിയുടെ ടി.ബി. റിപ്പോർട്ട് അപ്‌ലോഡ് ചെയ്യുക</string>
+    <string name="health_update2_status">സ്ഥിതി: അടിയന്തിരം</string>
+
+    <string name="health_update3_text">കോവിഡ് ഡോസ് പരിപാടി – സെപ്റ്റംബർ 20, എറണാകുളം</string>
+    <string name="health_update3_status">സ്ഥിതി: വരാനിരിക്കുന്നത്</string>
+
+
+    <!-- Top Bar -->
+    <string name="title_patients">രോഗികൾ</string>
+    <string name="hint_search_patients">രോഗികളെ തിരയുക...</string>
+
+    <!-- Patient 1 -->
+    <string name="patient1_name">റോഹിത് ശുക്ല</string>
+    <string name="patient1_gender">ലിംഗം: പുരുഷൻ</string>
+    <string name="patient1_age">വയസ്സ്: 27 വർഷം</string>
+    <string name="patient1_last_visit">അവസാന സന്ദർശനം: 2 ദിവസം മുമ്പ്</string>
+
+    <!-- Patient 2 -->
+    <string name="patient2_name">സോണാ ഠാക്കൂർ</string>
+    <string name="patient2_gender">ലിംഗം: സ്ത്രീ</string>
+    <string name="patient2_age">വയസ്സ്: 22 വർഷം</string>
+    <string name="patient2_last_visit">അവസാന സന്ദർശനം: 5 ദിവസം മുമ്പ്</string>
+
+    <!-- Patient 3 -->
+    <string name="patient3_name">പ്രിയ വേർമ</string>
+    <string name="patient3_gender">ലിംഗം: സ്ത്രീ</string>
+    <string name="patient3_age">വയസ്സ്: 22 വർഷം</string>
+    <string name="patient3_last_visit">അവസാന സന്ദർശനം: 15 ദിവസം മുമ്പ്</string>
+
+    <!-- Patient 4 -->
+    <string name="patient4_name">അരുൺ</string>
+    <string name="patient4_gender">ലിംഗം: പുരുഷൻ</string>
+    <string name="patient4_age">വയസ്സ്: 25 വർഷം</string>
+    <string name="patient4_last_visit">അവസാന സന്ദർശനം: ഒരു ആഴ്ച മുമ്പ്</string>
+
+    <!-- Profile Header -->
+    <string name="worker_profile">തൊഴിലാളിയുടെ പ്രൊഫൈൽ</string>
+    <string name="health_card_id">ഹെൽത്ത് കാർഡ് ഐഡി: HC1234</string>
+
+    <!-- QR Code -->
+    <string name="health_card_qr_code">ഹെൽത്ത് കാർഡ് ക്യൂആർ കോഡ്</string>
+
+    <!-- Personal Info Section -->
+    <string name="personal_information">സ്വകാര്യ വിവരങ്ങൾ</string>
+    <string name="full_name">പൂർണ്ണ പേര്</string>
+    <string name="aadhar_number">ആധാർ നമ്പർ</string>
+    <string name="date_of_birth">ജനന തീയതി</string>
+    <string name="blood_group">രക്ത ഗ്രൂപ്പ്</string>
+
+    <!-- Contact Info Section -->
+    <string name="contact_information">ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ</string>
+    <string name="phone_number">ഫോൺ നമ്പർ</string>
+    <string name="emergency_contact">അടിയന്തര ബന്ധം</string>
+    <string name="address">വിലാസം</string>
+    <string name="current_work_site">നിലവിലെ ജോലി സ്ഥലം</string>
+
+    <!-- Health Info Section -->
+    <string name="health_information">ആരോഗ്യ വിവരങ്ങൾ</string>
+    <string name="allergies">ആലർജികൾ</string>
+    <string name="none">ഒന്നുമില്ല</string>
+    <string name="chronic_conditions">സ്ഥിര രോഗങ്ങൾ</string>
+    <string name="last_health_checkup">അവസാന ആരോഗ്യ പരിശോധന</string>
+
+    <!-- Buttons -->
+    <string name="view_health_records">ആരോഗ്യ രേഖകൾ കാണുക</string>
+    <string name="schedule_health_checkup">ആരോഗ്യ പരിശോധന ഷെഡ്യൂൾ ചെയ്യുക</string>
+    <string name="update_information">വിവരങ്ങൾ പുതുക്കുക</string>
+
+
+    <!-- Example extra worker data -->
+    <string name="worker_name">രാജേഷ് കുമാർ</string>
+    <string name="location_address">കക്കനാട്, എറണാകുളം ജില്ല, കേരള</string>
+    <string name="site_name">കൊച്ചി മെട്രോ നിർമാണ സൈറ്റ് - ഘട്ടം 2</string>
+
+    <string name="worker_dob">12/05/1985</string>
+    <string name="worker_blood_group">ബി+</string>
+    <string name="worker_phone">+91 9876543210</string>
+    <string name="worker_emergency_contact">+91 9123456780</string>
+    <string name="worker_health_checkup_date">10/07/2024</string>
+
+    <string name="chronic_condition_diabetes">പ്രമേഹം ടൈപ്പ് 2</string>
+
+
+    <string name="profile">പ്രൊഫൈൽ</string>
+
+    <string name="med_reg_no_label">മെഡ് രജിസ് നമ്പർ: DMC12345</string>
+    <string name="doctor_qr_code">ഡോക്ടർ ക്യൂആർ കോഡ്</string>
+    <string name="medical_reg_number">മെഡിക്കൽ രജിസ്ട്രേഷൻ നമ്പർ</string>
+    <string name="specialization">സ്പെഷ്യലൈസേഷൻ</string>
+    <string name="view_appointments">അപ്പോയിന്റ്മെന്റുകൾ കാണുക</string>
+    <string name="my_patients">എന്റെ രോഗികൾ</string>
+
+    <!-- Example Data -->
+    <string name="doctor_name">ഡോ. രാജ്‌വീർ ശർമ്മ</string>
+    <string name="doctor_phone">+91 9876543210</string>
+    <string name="doctor_specialization">ഹൃദയരോഗ വിദഗ്ധൻ</string>
+
+    <string name="my_records">എന്റെ റെക്കോർഡുകൾ</string>
+    <string name="search_hint4">പ്രിസ്ക്രിപ്ഷൻ, ലാബ് റിപ്പോർട്ട് തിരയുക...</string>
+    <string name="lab_report">ലാബ് റിപ്പോർട്ട്</string>
+    <string name="doctor_name1">ഡോ. ശർമ്മ</string>
+    <string name="doctor_name2">ഡോ. മേനോൻ</string>
+    <string name="cholesterol_test">കൊളസ്ട്രോൾ പരിശോധന</string>
+    <string name="general_medicine">ജനറൽ മെഡിസിൻ</string>
+    <string name="orthopedics">ഓർത്തോപീഡിക്സ്</string>
+    <string name="lab">ലാബ്</string>
+    <string name="date1">12 ആഗസ്റ്റ് 2025</string>
+    <string name="date2">02 ആഗസ്റ്റ് 2025</string>
+    <string name="date3">28 ജൂലൈ 2025</string>
+    <string name="download">⬇️</string>
+
+
+    <string name="title_help_support">സഹായം &amp; പിന്തുണ</string>
+    <string name="search_hint5">ഒരു സ്ഥലത്ത് ആശുപത്രികൾ, അടിയന്തര നമ്പുകൾ, ആരോഗ്യ ടിപ്പുകൾ</string>
+
+    <string name="header_emergency_help">അടിയന്തര സഹായം</string>
+    <string name="button_emergency">അടിയന്തര ബട്ടൺ</string>
+
+    <string name="header_nearby_hospitals">അടുത്തുള്ള ആശുപത്രികൾ</string>
+    <string name="header_government_hospital">സർക്കാർ ആശുപത്രി</string>
+
+    <string name="hospital1_name">സർക്കാർ മെഡിക്കൽ കോളേജ്, തിരുവന്തപുരം</string>
+    <string name="hospital1_address">ഉല്ലൂർ റോഡ്, തിരുവന്തപുരം ~ 2.3 കിലോ മീറ്റർ</string>
+
+    <string name="hospital2_name">ജനറൽ ആശുപത്രി, തിരുവന്തപുരം</string>
+    <string name="hospital2_address">സ്റ്റാച്ച്യു ജംഗ്ഷൻ സമീപം ~ 3.8 കിലോ മീറ്റർ</string>
+
+    <string name="header_private_hospital">സ്വകാര്യ ആശുപത്രി</string>
+    <string name="hospital3_name">KIMS ഹെൽത്ത്, തിരുവ/mantram</string>
+    <string name="hospital3_address">അനയാറ, തിരുവ/mantram ~ 6.0 കിലോ മീറ്റർ</string>
+    <string name="hospital4_name">NIMS മെഡിസിറ്റി</string>
+    <string name="hospital4_address">നെയൂട്ടീങ്കര, തിരുവ/mantram ~ 7.0 കിലോ മീറ്റർ</string>
+
+    <string name="header_emergency_numbers">അടിയന്തര നമ്പുകൾ</string>
+    <string name="ambulance">ആംബുലൻസ്</string>
+    <string name="fire_brigade">ഫയർ ബ്രിഗേഡ്</string>
+    <string name="police">പോലീസ്</string>
+    <string name="button_call_now">വിളിക്കുക</string>
+
+    <string name="header_health_tutorials">ആരോഗ്യ ട്യൂട്ടോറിയുകൾ</string>
+    <string name="health_tutorial_subtitle">പ്രതിദിന ആരോഗ്യത്തിന് ലളിതമായ മാർഗങ്ങൾ</string>
+
+    <string name="bp_tutorial_title">വീട്ടിൽ രക്തസമ്മർദ്ദം പരിശോധിക്കാൻ</string>
+    <string name="bp_tutorial_subtitle">ലളിതമായ ടിപ്പുകൾ ഉൾപ്പെടുന്ന ഘട്ടങ്ങൾ</string>
+    <string name="address5">വിലാസം</string>
+    <string name="bs_tutorial_title">ഗ്ലുക്കോമീറ്റർ ഉപയോഗിച്ച് രക്തത്തിൽ ശർക്കര അളക്കൽ</string>
+    <string name="bs_tutorial_subtitle">വീട്ടിൽ എളുപ്പത്തിൽ ചെയ്യാവുന്ന നടപടികൾ</string>
+    <string name="button_watch_here">ഇവിടെ കാണൂ</string>
+
+    <string name="voice_message_info">
+        നിങ്ങളുടെ ശബ്ദസന്ദേശം നേരിട്ട് അടുത്തുള്ള ആശുപത്രിയിലേക്ക് അയയ്ക്കപ്പെടും. നിങ്ങൾക്ക് സംസാരിക്കാൻ കഴിയാതിരുന്നാലും, നിങ്ങളുടെ സ്ഥാനംയും ശബ്ദ മുന്നറിയിപ്പും സ്വയമേവ അയയ്ക്കപ്പെടും.
+    </string>
+
+    <string name="current_work_site_address">നിലവിലെ ജോലി സ്ഥലത്തിന്റെ വിലാസം</string>
+</resources>
+
+

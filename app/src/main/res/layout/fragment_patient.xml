@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Patient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F6F7FB">
+
+        <!-- Top Bar -->
+        <FrameLayout
+            android:id="@+id/top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:background="@drawable/topbar">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:id="@+id/text_welcome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/title_patients"
+                    android:textColor="@android:color/white"
+                    android:textSize="35sp"
+                    app:layout_constraintBottom_toTopOf="@+id/searchView"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.498"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.574" />
+
+                <androidx.appcompat.widget.SearchView
+                    android:id="@+id/searchView"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:background="@drawable/searchbar"
+                    app:iconifiedByDefault="false"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.783"
+                    app:queryHint="@string/hint_search_patients" />
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="51dp"
+                    android:layout_height="41dp"
+                    android:src="@drawable/patient"
+                    app:layout_constraintBottom_toTopOf="@+id/searchView"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.822"
+                    app:layout_constraintStart_toEndOf="@+id/text_welcome"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.649" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </FrameLayout>
+
+        <!-- Patient List -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- Patient Card 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:background="#E6E8EB"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="14dp"
+                    android:elevation="2dp"
+                    android:padding="10dp"
+                    android:gravity="center_vertical"
+                    android:clipToPadding="false"
+                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginStart="8dp"
+                    android:radius="18dp">
+
+                    <ImageView
+                        android:layout_width="69dp"
+                        android:layout_height="90dp"
+                        android:contentDescription="profile"
+                        android:src="@drawable/patientm2" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient1_name"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textColor="#222"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient1_gender"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textColor="#333"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:text="@string/patient1_age"
+                            android:textColor="#333"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient1_last_visit"
+                            android:textColor="#888"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textSize="13sp"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@drawable/rightarrow"
+                        android:layout_gravity="center_vertical"
+                        android:contentDescription="go" />
+                </LinearLayout>
+
+                <!-- Patient Card 2 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:background="#E6E8EB"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="14dp"
+                    android:elevation="2dp"
+                    android:padding="10dp"
+                    android:gravity="center_vertical"
+                    android:clipToPadding="false"
+                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginStart="8dp"
+                    android:radius="18dp">
+
+                    <ImageView
+                        android:layout_width="69dp"
+                        android:layout_height="90dp"
+                        android:contentDescription="profile"
+                        android:src="@drawable/patientw1" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:text="@string/patient2_name"
+                            android:textColor="#222"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient2_gender"
+                            android:textColor="#333"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient2_age"
+                            android:textColor="#333"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient2_last_visit"
+                            android:textColor="#888"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            app:autoSizeStepGranularity="2sp"
+                            android:textSize="13sp"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@drawable/rightarrow"
+                        android:layout_gravity="center_vertical"
+                        android:contentDescription="go" />
+                </LinearLayout>
+
+                <!-- Patient Card 3 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:background="#E6E8EB"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="14dp"
+                    android:elevation="2dp"
+                    android:padding="10dp"
+                    android:gravity="center_vertical"
+                    android:clipToPadding="false"
+                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginStart="8dp"
+                    android:radius="18dp">
+
+                    <ImageView
+                        android:layout_width="69dp"
+                        android:layout_height="90dp"
+                        android:contentDescription="profile"
+                        android:src="@drawable/patientw3" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient3_name"
+                            android:textColor="#222"
+                            android:textSize="20sp"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient3_gender"
+                            android:textColor="#333"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient3_age"
+                            android:textColor="#333"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient3_last_visit"
+                            android:textColor="#888"
+                            android:textSize="13sp"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@drawable/rightarrow"
+                        android:layout_gravity="center_vertical"
+                        android:contentDescription="go" />
+                </LinearLayout>
+
+                <!-- Patient Card 4 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:background="#E6E8EB"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="14dp"
+                    android:elevation="2dp"
+                    android:padding="10dp"
+                    android:gravity="center_vertical"
+                    android:clipToPadding="false"
+                    android:layout_marginHorizontal="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginStart="8dp"
+                    android:radius="18dp">
+
+                    <ImageView
+                        android:layout_width="71dp"
+                        android:layout_height="120dp"
+                        android:contentDescription="profile"
+                        android:src="@drawable/patientm4" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="12dp"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="208dp"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient4_name"
+                            android:textColor="#222"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            app:autoSizeMaxTextSize="13sp"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeTextType="uniform" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient4_gender"
+                            android:textColor="#333"
+                            android:textSize="14sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeTextType="uniform" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient4_age"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textColor="#333"
+                            android:textSize="14sp" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/patient4_last_visit"
+                            android:textColor="#888"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="9sp"
+                            app:autoSizeMaxTextSize="13sp"
+                            android:textSize="13sp"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+                    <ImageView
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@drawable/rightarrow"
+                        android:layout_gravity="center_vertical"
+                        android:contentDescription="go" />
+                </LinearLayout>
+
+                <!-- Add Patient Button -->
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+
+</FrameLayout>

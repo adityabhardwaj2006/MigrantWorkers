@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">हेल्थलिंक</string>
+    <string name="app_tagline">आपका पोर्टेबल स्वास्थ्य रिकॉर्ड सिस्टम</string>
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="login_doctor">डॉक्टर के रूप में लॉगिन करें</string>
+    <string name="login_user">कर्मचारी के रूप में लॉगिन करें</string>
+    <string name="doctor_icon_desc">डॉक्टर आइकन</string>
+    <string name="user_icon_desc">यूज़र आइकन</string>
+        <string name="hint_aadhaar">आधार नंबर</string>
+        <string name="hint_email">ईमेल</string>
+        <string name="hint_phone">फोन नंबर</string>
+    <string name="app_logo">ऐप लोगो</string>
+    <string name="email_or_phone">ईमेल या फ़ोन</string>
+    <string name="password">पासवर्ड</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="login">लॉग इन</string>
+
+    <!-- Titles -->
+    <string name="appointments_title">नियुक्तियाँ</string>
+
+    <!-- Patient Names -->
+    <string name="patient_shradha">श्रद्धा</string>
+    <string name="patient_mohan">मोहन</string>
+    <string name="patient_georgia">जॉर्जिया क्विन</string>
+    <string name="patient_satyam">सत्यम</string>
+
+    <!-- Common Labels -->
+    <string name="follow_up">अनुवर्ती</string>
+    <string name="accept">स्वीकृत करें</string>
+    <string name="reject">अस्वीकार करें</string>
+    <string name="in_present">उपस्थित</string>
+    <string name="video_call">वीडियो कॉल</string>
+    <string name="completed">पूर्ण</string>
+
+    <!-- Date/Time -->
+    <string name="shradha_datetime">📅 8 सितम्बर | 6 बजे</string>
+    <string name="mohan_datetime">📅 आज | 5:30 बजे</string>
+    <string name="georgia_datetime">📅 आज | 5:30 बजे</string>
+    <string name="satyam_datetime">📅 आज | 5:30 बजे</string>
+
+
+    <string name="sign_up">साइन अप</string>
+    <string name="or_login_with">या लॉगिन करें</string>
+        <string name="hint_password">पासवर्ड</string>
+        <string name="btn_sign_up">साइन अप</string>
+        <string name="text_already_account">पहले से खाता है?</string>
+        <string name="btn_sign_in">साइन इन</string>
+    <string-array name="specializations">
+        <item>एलर्जिस्ट / इम्यूनोलॉजिस्ट</item>
+        <item>एनेस्थेसियोलॉजिस्ट</item>
+        <item>कार्डियोलॉजिस्ट</item>
+        <item>कार्डियोथोरैसिक सर्जन</item>
+        <item>डेंटिस्ट</item>
+        <item>डर्मेटोलॉजिस्ट</item>
+        <item>एंडोक्राइनोलॉजिस्ट</item>
+        <item>ईएनटी विशेषज्ञ (ओटोलैरिंजोलॉजिस्ट)</item>
+        <item>गैस्ट्रोएंटरोलॉजिस्ट</item>
+        <item>जनरल फिजिशियन</item>
+        <item>जनरल सर्जन</item>
+        <item>जेरियाट्रिशियन</item>
+        <item>गाइनकोलॉजिस्ट / ऑब्स्टेट्रिशियन</item>
+        <item>हीमाटोलॉजिस्ट</item>
+        <item>हेपेटोलॉजिस्ट</item>
+        <item>इंफेक्शियस डिज़ीज़ स्पेशलिस्ट</item>
+        <item>नेफ्रोलॉजिस्ट</item>
+        <item>न्यूरोलॉजिस्ट</item>
+        <item>न्यूरोसर्जन</item>
+        <item>ऑंकोलॉजिस्ट</item>
+        <item>ऑफ्थाल्मोलॉजिस्ट</item>
+        <item>ऑर्थोपेडिक सर्जन</item>
+        <item>पेडियाट्रिशियन</item>
+        <item>प्लास्टिक सर्जन</item>
+        <item>साइक्रियाट्रिस्ट</item>
+        <item>पल्मोनोलॉजिस्ट</item>
+        <item>रेडियोलॉजिस्ट</item>
+        <item>रूमैटोलॉजिस्ट</item>
+        <item>स्पोर्ट्स मेडिसिन स्पेशलिस्ट</item>
+        <item>यूरोलॉजिस्ट</item>
+        <item>वैस्कुलर सर्जन</item>
+    </string-array>
+
+
+    <string name="app_icon">ऐप आइकन</string>
+    <string name="hint_full_name">पूरा नाम</string>
+    <string name="hint_medical_reg">मेडिकल पंजीकरण संख्या</string>
+    <string name="hint_specialization">विशेषज्ञता</string>
+    <string name="signup">साइन अप</string>
+    <string name="already_have_account">पहले से खाता है?</string>
+    <string name="sign_in">साइन इन</string>
+
+    <!-- Header -->
+    <string name="consult_doctor">डॉक्टर से सलाह लें</string>
+    <string name="find_specialist">अपना विशेषज्ञ आसानी से खोजें</string>
+    <string name="search_hint">डॉक्टर, लक्षण खोजें...</string>
+
+    <!-- Doctor categories -->
+    <string name="general_doctor">सामान्य डॉक्टर</string>
+    <string name="eye_specialist">नेत्र विशेषज्ञ</string>
+    <string name="dentist">दंत चिकित्सक</string>
+    <string name="orthopedic">ऑर्थोपेडिक</string>
+    <string name="child_care">बाल&#10;देखभाल</string>
+    <string name="elderly_care">वरिष्ठ&#10;देखभाल</string>
+    <string name="cardiologist">हृदय विशेषज्ञ</string>
+    <string name="neurologist">न्यूरोलॉजिस्ट</string>
+
+    <!-- Sections -->
+    <string name="find_doctor_problem">अपनी समस्या के लिए डॉक्टर खोजें</string>
+    <string name="recent_consults">हाल की सलाह</string>
+    <string name="see_all">सभी देखें ›</string>
+    <string name="recommended_for_you">आपके लिए सिफ़ारिश</string>
+    <string name="verified_text">सभी डॉक्टर प्रमाणित हैं – आपकी सेहत केवल एक टैप दूर है।</string>
+    <string name="new_consult">नई सलाह</string>
+
+    <!-- Recent doctors -->
+    <string name="doc1_name">डॉ. राकेश शर्मा</string>
+    <string name="doc1_specialization">सामान्य चिकित्सक</string>
+    <string name="doc1_lastconsult">अंतिम सलाह: 01 सितम्बर 2025</string>
+
+    <string name="doc2_name">डॉ. मीरा नायर</string>
+    <string name="doc2_specialization">बाल रोग विशेषज्ञ</string>
+    <string name="doc2_lastconsult">अंतिम सलाह: 20 अगस्त 2025</string>
+
+    <!-- Recommended doctors -->
+    <string name="rec1_name">डॉ. राज</string>
+    <string name="rec1_specialization">दंत चिकित्सक</string>
+
+    <string name="rec2_name">डॉ. अनु</string>
+    <string name="rec2_specialization">सामान्य चिकित्सक</string>
+
+    <string name="rec3_name">डॉ. देव</string>
+    <string name="rec3_specialization">नेत्र विशेषज्ञ</string>
+
+    <string name="welcome">स्वागत है</string>
+    <string name="username">राजेश 👋</string>
+    <string name="search_hint2">डॉक्टर, जांच या रिकॉर्ड खोजें...</string>
+
+    <string name="categories">श्रेणियाँ</string>
+
+    <string name="book_lab_test">लैब टेस्ट बुक करें</string>
+    <string name="medicines">दवाइयाँ</string>
+    <string name="health_plans">स्वास्थ्य योजनाएँ</string>
+    <string name="vaccination">टीकाकरण</string>
+    <string name="emergency">आपातकालीन</string>
+
+    <string name="upcoming_events">आगामी सरकारी कार्यक्रम</string>
+    <string name="free_health_camp">मुफ़्त स्वास्थ्य शिविर\nइस सप्ताह – आज ही जुड़ें!</string>
+    <string name="book_slot">आज ही अपना स्लॉट बुक करें</string>
+    <string name="vaccination_drive">टीकाकरण अभियान\nअगले सप्ताह!</string>
+    <string name="get_dose">समय पर अपनी खुराक लें</string>
+
+    <string name="recent_records">हाल के रिकॉर्ड</string>
+    <string name="prescription">पर्ची</string>
+    <string name="appointment">नियुक्ति</string>
+
+    <string name="doctor_sharma">डॉ. शर्मा</string>
+    <string name="doctor_menon">डॉ. मेनन</string>
+    <string name="prescription_details">12 अगस्त 2025 | सामान्य चिकित्सा</string>
+    <string name="appointment_details">02 अगस्त 2025 | अस्थि रोग</string>
+
+    <string name="health_reminders">स्वास्थ्य अनुस्मारक</string>
+    <string name="reminder_bp">ब्लड प्रेशर की दवा भरनी है</string>
+    <string name="reminder_checkup">सामान्य जांच पूरी – 01 सितम्बर</string>
+    <string name="reminder_polio">पोलियो बूस्टर डोज़ 15 सितम्बर को</string>
+
+    <string name="welcome_text">स्वागत है</string>
+    <string name="username_text">डॉ. राजवीर 👋</string>
+    <string name="search_hint3">डॉक्टर, टेस्ट या रिकॉर्ड खोजें...</string>
+
+    <string name="categories_label">श्रेणियाँ</string>
+    <string name="prescriptions_text">नुस्खे</string>
+    <string name="reports_text">रिपोर्ट्स</string>
+    <string name="health_updates_text">स्वास्थ्य अपडेट्स</string>
+    <string name="emergency_alerts_text">आपातकालीन अलर्ट</string>
+
+    <string name="upcoming_appointments">आगामी अपॉइंटमेंट्स</string>
+    <string name="appointment1_name">रेमा शर्मा</string>
+    <string name="appointment1_time">आज | शाम 5:30 बजे</string>
+    <string name="appointment1_mode">वीडियो कॉल</string>
+
+    <string name="appointment2_name">डॉ. अजय मेनन</string>
+    <string name="appointment2_time">कल | सुबह 10:00 बजे</string>
+    <string name="appointment2_mode">प्रत्यक्ष</string>
+
+    <string name="appointment3_name">प्रिया वर्मा</string>
+    <string name="appointment3_time">सोमवार | दोपहर 2:45 बजे</string>
+    <string name="appointment3_mode">होम विज़िट</string>
+
+    <string name="health_updates_title">स्वास्थ्य अपडेट्स</string>
+    <string name="health_updates_status">1 आगामी | 2 जरूरी | 1 पूर्ण</string>
+
+    <string name="health_update1_text">टीकाकरण अभियान – 12 सितम्बर, कोच्चि</string>
+    <string name="health_update1_status">स्थिति: जरूरी</string>
+
+    <string name="health_update2_text">10 सितम्बर से पहले मरीज की टीबी रिपोर्ट अपलोड करें</string>
+    <string name="health_update2_status">स्थिति: जरूरी</string>
+
+    <string name="health_update3_text">कोविड डोज अभियान – 20 सितम्बर, एर्नाकुलम</string>
+    <string name="health_update3_status">स्थिति: आगामी</string>
+
+
+    <!-- Top Bar -->
+    <string name="title_patients">मरीज़</string>
+    <string name="hint_search_patients">मरीज़ खोजें...</string>
+
+    <!-- Patient 1 -->
+    <string name="patient1_name">रोहित शुक्ला</string>
+    <string name="patient1_gender">लिंग: पुरुष</string>
+    <string name="patient1_age">आयु: 27 वर्ष</string>
+    <string name="patient1_last_visit">अंतिम मुलाक़ात: 2 दिन पहले</string>
+
+    <!-- Patient 2 -->
+    <string name="patient2_name">सोना ठाकुर</string>
+    <string name="patient2_gender">लिंग: महिला</string>
+    <string name="patient2_age">आयु: 22 वर्ष</string>
+    <string name="patient2_last_visit">अंतिम मुलाक़ात: 5 दिन पहले</string>
+
+    <!-- Patient 3 -->
+    <string name="patient3_name">प्रिया वर्मा</string>
+    <string name="patient3_gender">लिंग: महिला</string>
+    <string name="patient3_age">आयु: 22 वर्ष</string>
+    <string name="patient3_last_visit">अंतिम मुलाक़ात: 15 दिन पहले</string>
+
+    <!-- Patient 4 -->
+    <string name="patient4_name">अरुण</string>
+    <string name="patient4_gender">लिंग: पुरुष</string>
+    <string name="patient4_age">आयु: 25 वर्ष</string>
+    <string name="patient4_last_visit">अंतिम मुलाक़ात: एक सप्ताह पहले</string>
+
+    <!-- Profile Header -->
+    <string name="worker_profile">श्रमिक प्रोफ़ाइल</string>
+    <string name="health_card_id">हेल्थ कार्ड आईडी: HC1234</string>
+
+    <!-- QR Code -->
+    <string name="health_card_qr_code">हेल्थ कार्ड क्यूआर कोड</string>
+
+    <!-- Personal Info Section -->
+    <string name="personal_information">व्यक्तिगत जानकारी</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="aadhar_number">आधार नंबर</string>
+    <string name="date_of_birth">जन्म तिथि</string>
+    <string name="blood_group">ब्लड ग्रुप</string>
+
+    <!-- Contact Info Section -->
+    <string name="contact_information">संपर्क जानकारी</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="emergency_contact">आपातकालीन संपर्क</string>
+    <string name="address">पता</string>
+    <string name="current_work_site">वर्तमान कार्य स्थल</string>
+
+    <!-- Health Info Section -->
+    <string name="health_information">स्वास्थ्य जानकारी</string>
+    <string name="allergies">एलर्जी</string>
+    <string name="none">कोई नहीं</string>
+    <string name="chronic_conditions">पुरानी बीमारियाँ</string>
+    <string name="last_health_checkup">अंतिम स्वास्थ्य जांच</string>
+
+    <!-- Buttons -->
+    <string name="view_health_records">स्वास्थ्य रिकॉर्ड देखें</string>
+    <string name="schedule_health_checkup">स्वास्थ्य जांच शेड्यूल करें</string>
+    <string name="update_information">जानकारी अपडेट करें</string>
+
+    <string name="worker_name">राजेश कुमार</string>
+    <string name="location_address">कक्कनाड, एर्नाकुलम जिला, केरल</string>
+    <string name="site_name">कोच्चि मेट्रो निर्माण स्थल - चरण 2</string>
+
+    <string name="worker_dob">12/05/1985</string>
+    <string name="worker_blood_group">बी+</string>
+    <string name="worker_phone">+91 9876543210</string>
+    <string name="worker_emergency_contact">+91 9123456780</string>
+    <string name="worker_health_checkup_date">10/07/2024</string>
+    <string name="chronic_condition_diabetes">मधुमेह टाइप 2</string>
+
+
+    <string name="profile">प्रोफ़ाइल</string>
+
+    <string name="med_reg_no_label">मेड रजिस्ट्रेशन नं.: DMC12345</string>
+    <string name="doctor_qr_code">डॉक्टर क्यूआर कोड</string>
+    <string name="medical_reg_number">मेडिकल रजिस्ट्रेशन नंबर</string>
+    <string name="specialization">विशेषज्ञता</string>
+    <string name="view_appointments">अपॉइंटमेंट देखें</string>
+    <string name="my_patients">मेरे रोगी</string>
+
+    <!-- Example Data -->
+    <string name="doctor_name">डॉ. राजवीर शर्मा</string>
+    <string name="doctor_phone">+91 9876543210</string>
+    <string name="doctor_specialization">हृदय रोग विशेषज्ञ</string>
+
+    <string name="my_records">मेरे रिकॉर्ड</string>
+    <string name="search_hint4">प्रिस्क्रिप्शन, लैब रिपोर्ट खोजें...</string>
+    <string name="lab_report">प्रयोगशाला रिपोर्ट</string>
+    <string name="doctor_name1">डॉ. शर्मा</string>
+    <string name="doctor_name2">डॉ. मेनन</string>
+    <string name="cholesterol_test">कोलेस्ट्रॉल टेस्ट</string>
+    <string name="general_medicine">सामान्य चिकित्सा</string>
+    <string name="orthopedics">अस्थि रोग</string>
+    <string name="lab">प्रयोगशाला</string>
+    <string name="date1">12 अगस्त 2025</string>
+    <string name="date2">02 अगस्त 2025</string>
+    <string name="date3">28 जुलाई 2025</string>
+    <string name="download">⬇️</string>
+
+    <string name="title_help_support">सहायता और समर्थन</string>
+    <string name="search_hint5">एक ही स्थान पर अस्पताल, आपातकालीन नंबर और स्वास्थ्य टिप्स खोजें</string>
+
+    <string name="header_emergency_help">आपातकालीन सहायता</string>
+    <string name="button_emergency">आपातकालीन बटन</string>
+
+    <string name="header_nearby_hospitals">पास के अस्पताल</string>
+    <string name="header_government_hospital">सरकारी अस्पताल</string>
+
+    <string name="hospital1_name">सरकारी मेडिकल कॉलेज, तिरुवनंतपुरम</string>
+    <string name="hospital1_address">उल्लूर रोड, तिरुवनंतपुरम ~2.3 कि॰मी॰ दूर</string>
+
+    <string name="hospital2_name">जनरल अस्पताल, तिरुवनंतपुरम</string>
+    <string name="hospital2_address">स्टैच्यू जंक्शन के पास ~3.8 कि॰मी॰ दूर</string>
+
+    <string name="header_private_hospital">निजी अस्पताल</string>
+
+    <string name="hospital3_name">KIMS हेल्थ, तिरुवनमपुरम</string>
+    <string name="hospital3_address">अनयारा, तिरुवनमपुरम ~6.0 कि॰मी॰ दूर</string>
+
+    <string name="hospital4_name">NIMS मेडिसिटी</string>
+    <string name="hospital4_address">नैय्यत्तिंकरा, तिरुवनमपुरम ~7.0 कि॰मी॰ दूर</string>
+    <string name="address5">पता</string>
+    <string name="header_emergency_numbers">आपातकालीन नंबर</string>
+    <string name="ambulance">एम्बुलेंस</string>
+    <string name="fire_brigade">फ़ायर ब्रिगेड</string>
+    <string name="police">पुलिस</string>
+    <string name="button_call_now">कॉल करें</string>
+    <string name="current_work_site_address">वर्तमान कार्य स्थल का पता</string>
+    <string name="header_health_tutorials">स्वास्थ्य ट्यूटोरियल</string>
+    <string name="health_tutorial_subtitle">रोज़ाना के स्वास्थ्य के लिए सरल मार्गदर्शिका</string>
+
+    <string name="bp_tutorial_title">घर में रक्तचाप कैसे जांचें</string>
+    <string name="bp_tutorial_subtitle">सरल टिप्स के साथ चरण-दर-चरण मार्गदर्शिका</string>
+
+    <string name="bs_tutorial_title">ग्लूकोमीटर से रक्त शर्करा कैसे मापें</string>
+    <string name="bs_tutorial_subtitle">आप घर में यह आसानी से कर सकते हैं</string>
+
+    <string name="button_watch_here">यहां देखें</string>
+
+    <string name="voice_message_info">
+        आपकी आवाज़ संदेश सीधे नज़दीकी अस्पताल को भेजा जाएगा। यदि आप बोल नहीं सकते, तो भी आपका स्थान और आवाज़ अलर्ट स्वचालित रूप से भेजा जाएगा।
+    </string>
+
+</resources>
+
+
+

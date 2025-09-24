@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">హెల్త్ లింక్</string>
+    <string name="app_tagline">మీ పోర్టబుల్ ఆరోగ్య రికార్డు సిస్టమ్</string>
+    <string name="choose_language">భాషను ఎంచుకోండి</string>
+    <string name="login_doctor">డాక్టర్ గా లాగిన్ అవ్వండి</string>
+    <string name="login_user">పని వంతుడిగా లాగిన్ అవ్వండి</string>
+    <string name="doctor_icon_desc">డాక్టర్ ఐకన్</string>
+    <string name="user_icon_desc">వినియోగదారు ఐకన్</string>
+    <string name="hint_aadhaar">ఆధార్ నంబర్</string>
+    <string name="app_logo">యాప్ లోగో</string>
+    <string name="hint_email">ఈమెయిల్</string>
+    <string name="hint_phone">ఫోన్ నంబర్</string>
+    <string name="hint_password">పాస్వర్డ్</string>
+    <string name="email_or_phone">ఈమెయిల్ లేదా ఫోన్</string>
+    <string name="password">పాస్వర్డ్</string>
+
+    <string name="appointments_title">సమయ నియమాలు</string>
+
+    <string name="patient_shradha">శ్రధా</string>
+    <string name="patient_mohan">మోహన్</string>
+    <string name="patient_georgia">జార్జియా క్విన్</string>
+    <string name="patient_satyam">సత్యం</string>
+
+    <string name="follow_up">ఫాలో-అప్</string>
+    <string name="accept">అంగీకరించండి</string>
+    <string name="reject">తిరస్కరించండి</string>
+    <string name="in_present">ఇటీవల ఉన్నారు</string>
+    <string name="video_call">వీడియో కాల్</string>
+    <string name="completed">పూర్తయింది</string>
+
+    <string name="shradha_datetime">📅 సెప్టెంబర్ 8 | సాయంత్రం 6</string>
+    <string name="mohan_datetime">📅 ఈ రోజు | సాయంత్రం 5:30</string>
+    <string name="georgia_datetime">📅 ఈ రోజు | సాయంత్రం 5:30</string>
+    <string name="satyam_datetime">📅 ఈ రోజు | సాయంత్రం 5:30</string>
+
+    <string name="forgot_password">పాస్వర్డ్ మర్చిపోయారా?</string>
+    <string name="login">లాగిన్</string>
+    <string name="sign_up">సైన్ అప్</string>
+    <string name="or_login_with">లేదా ఇవితో లాగిన్ అవ్వండి</string>
+    <string name="btn_sign_up">సైన్ అఫ్</string>
+    <string name="text_already_account">మీకు ఇప్పటికే ఖాతా ఉందా?</string>
+    <string name="btn_sign_in">సైన్ ఇన్</string>
+
+    <string-array name="specializations">
+        <item>అలర్జిస్ట్ / ఇమ్మునాలజిస్ట్</item>
+        <item>అనస్తీషియాలజిస్ట్</item>
+        <item>కార్డియాలజిస్ట్</item>
+        <item>కార్డియోథొరాసిక్ సర్జన్</item>
+        <item>దంత వైద్యుడు</item>
+        <item>చర్మ వైద్యుడు</item>
+        <item>ఎండోక్రినాలజిస్ట్</item>
+        <item>ఇఎన్‌టిఎ స్పెషలిస్ట్ (ఓటోలారింగాలజిస్ట్)</item>
+        <item>గాస్ట్రోఎంటరాలజిస్ట్</item>
+        <item>పొదుపు ఫిజీషియన్</item>
+        <item>జనరల్ సర్జన్</item>
+        <item>వयोచికిత్సకుని</item>
+        <item>గైనకాలజిస్ట్ / ఒబ్స్స్టెట్రిషియన్</item>
+        <item>హెమటాలజిస్ట్</item>
+        <item>హెపటాలజిస్ట్</item>
+        <item>ఇన్ఫెక్షియస్ డిసీజ్ స్పెషలిస్ట్</item>
+        <item>నెఫ్రాలజిస్ట్</item>
+        <item>న్యూరాలజిస్ట్</item>
+        <item>న్యూరోసర్జన్</item>
+        <item>ఆంకాలజిస్ట్</item>
+        <item>ఆప్టాల్మాలజిస్ట్</item>
+        <item>ఆర్థోపెడిక్ సర్జన్</item>
+        <item>పెడియాట్రిషియన్</item>
+        <item>ప్లాస్టిక్ సర్జన్</item>
+        <item>సైకియాట్రిస్ట్</item>
+        <item>పుల్మనాలజిస్ట్</item>
+        <item>రేడియాలజిస్ట్</item>
+        <item>రుమటాలజిస్ట్</item>
+        <item>స్పోర్ట్స్ మెడిసిన్ స్పెషలిస్ట్</item>
+        <item>యూరాలజిస్ట్</item>
+        <item>వాస్క్యులర్ సర్జన్</item>
+    </string-array>
+
+    <string name="app_icon">యాప్ ఐకాన్</string>
+    <string name="hint_full_name">పూర్తి పేరు</string>
+    <string name="hint_medical_reg">మెడికల్ రిజిస్ట్రేషన్ నంబర్</string>
+    <string name="hint_specialization">విశేషత</string>
+    <string name="signup">సైన్ అప్</string>
+    <string name="already_have_account">మీకు ఇప్పటికే ఖాతా ఉందా?</string>
+    <string name="sign_in">సైన్ ఇన్</string>
+
+    <string name="consult_doctor">డాక్టర్ ను సంప్రదించండి</string>
+    <string name="find_specialist">మీ సమస్యకు తగిన నిపుణునిని కనుగొనండి</string>
+    <string name="search_hint">డాక్టర్లు, లక్షణాలు...</string>
+
+    <string name="general_doctor">పొదుపు డాక్టర్</string>
+    <string name="eye_specialist">కంటి నిపుణుడు</string>
+    <string name="dentist">పల్నిర్మాణ వేత్త</string>
+    <string name="orthopedic">ఆర్థోపెడిక్</string>
+    <string name="child_care">శిశు పరిరక్షణ</string>
+    <string name="elderly_care">మున్నాది సంరక్షణ</string>
+    <string name="cardiologist">హృద్రోగ నిపుణుడు</string>
+    <string name="neurologist">న్యూరాలజిస్ట్</string>
+
+    <string name="find_doctor_problem">మీ సమస్యకు డాక్టర్ కనుగొనండి</string>
+    <string name="recent_consults">ఇటీవలి సంప్రదింపులు</string>
+    <string name="see_all">అన్నిటిని చూడండి ›</string>
+    <string name="recommended_for_you">మీ కోసం సిఫార్సులు</string>
+
+    <string name="doc1_name">డా. రాకేష్ శర్మ</string>
+    <string name="doc1_specialization">సాధారణ వైద్యుడు</string>
+    <string name="doc1_lastconsult">చివరి సంప్రదింపు: 01 సెప్టెంబర్ 2025</string>
+
+    <string name="doc2_name">డా. మీరా నాయర్</string>
+    <string name="doc2_specialization">పీడియాట్రిషియన్</string>
+    <string name="doc2_lastconsult">చివరి సంప్రదింపు: 20 ఆగస్టు 2025</string>
+
+    <string name="rec1_name">డా. రాజ్</string>
+    <string name="rec1_specialization">పల్నిర్మాణ వేత్త</string>
+
+    <string name="rec2_name">డా. అనూ</string>
+    <string name="rec2_specialization">పొదుపు డాక్టర్</string>
+
+    <string name="rec3_name">డా. దేవ్</string>
+    <string name="rec3_specialization">కంటి నిపుణుడు</string>
+    <string name="verified_text">అన్ని డాక్టర్లు ధ్రువీకరించబడ్డారు - మీ ఆరోగ్యం కేవలం ఒక ట్యాప్ దూరంలోనే ఉంది.</string>
+    <string name="new_consult">కొత్త సంప్రదింపు</string>
+
+    <string name="welcome">స్వాగతం</string>
+    <string name="username">రాజేష్ 👋</string>
+    <string name="search_hint2">డాక్టర్లు, పరీక్షలు, లేదా రికార్డులు వెతకండి...</string>
+
+    <string name="categories">వర్గాలు</string>
+    <string name="book_lab_test">ల్యాబ్ పరీక్ష బుకింగ్</string>
+    <string name="medicines">ఆసుతులు</string>
+    <string name="health_plans">ఆరోగ్య ప్రణాళికలు</string>
+    <string name="vaccination">టీకాలు</string>
+    <string name="emergency">అత్యవసరం</string>
+
+    <string name="upcoming_events">రాబోయే ప్రభుత్వ కార్యక్రమాలు</string>
+    <string name="free_health_camp">ఈ వారం ఉచిత ఆరోగ్య శిబిరం – ఇప్పుడే చేరండి!</string>
+    <string name="book_slot">ఇప్పుడే మీ స్లాట్ను బుక్ చేసుకోండి</string>
+    <string name="vaccination_drive">టీకా ప్రచారం – వచ్చే వారం!</string>
+    <string name="get_dose">మీ డోస్ సమయానికి పొందండి</string>
+
+    <string name="recent_records">ఇటీవలి రికార్డులు</string>
+    <string name="prescription">వైద్య సూచన</string>
+    <string name="appointment">నియామకం</string>
+
+    <string name="doctor_sharma">డా. శర్మ</string>
+    <string name="doctor_menon">డా. మెనన్</string>
+    <string name="prescription_details">12 ఆగస్టు 2025 | సాధారణ వైద్యం</string>
+    <string name="appointment_details">02 ఆగస్టు 2025 | ఆర్థోపెడిక్స్</string>
+
+    <string name="health_reminders">ఆరోగ్య గుర్తింపులు</string>
+    <string name="reminder_bp">రక్తపోటు మందు పునఃపూరణ అవసరం</string>
+    <string name="reminder_checkup">సాధారణ తనిఖీ పూర్తయింది – సెప్ 01</string>
+    <string name="reminder_polio">పోలియో బూస్టర్ డోస్ 15 సెప్టెంబర్ వరకు ఇవ్వాలి</string>
+
+    <string name="welcome_text">స్వాగతం</string>
+    <string name="username_text">డా. రాజ్వీర్ 👋</string>
+    <string name="search_hint3">డాక్టర్లు, పరీక్షలు లేదా రికార్డులు వెతకండి...</string>
+
+    <string name="categories_label">వర్గాలు</string>
+    <string name="prescriptions_text">వైద్య సూచనలు</string>
+    <string name="reports_text">అవలోకనాలు</string>
+    <string name="health_updates_text">ఆరోగ్య తాజా విజ్ఞప్తులు</string>
+    <string name="emergency_alerts_text">అత్యవసర హెచ్చరికలు</string>
+
+    <string name="upcoming_appointments">రాబోయే నియామకాలు</string>
+    <string name="appointment1_name">రేమా శర్మ</string>
+    <string name="appointment1_time">ఈ రోజు | సాయంత్రం 5:30</string>
+    <string name="appointment1_mode">వీడియో కాల్</string>
+
+    <string name="appointment2_name">డా. అజయ్ మెనన్</string>
+    <string name="appointment2_time">మరో రోజు | ఉదయం 10:00</string>
+    <string name="appointment2_mode">వ్యక్తిగత సమావేశం</string>
+
+    <string name="appointment3_name">ప్రియా వర్మ</string>
+    <string name="appointment3_time">సోమవారం | మధ్యాహ్నం 2:45</string>
+    <string name="appointment3_mode">ఇంటి సందర్శన</string>
+
+    <string name="health_updates_title">ఆరోగ్య నవీకరణలు</string>
+    <string name="health_updates_status">1 రాబోయే | 2 అత్యవసర | 1 పూర్తయింది</string>
+
+    <string name="health_update1_text">టీకా ప్రచారం – సెప్టెంబర్ 12, కోచ్చి</string>
+    <string name="health_update1_status">స్థితి: అత్యవసర</string>
+
+    <string name="health_update2_text">రోగి టిబి నివేదికలను సెప్టెంబర్ 10 కి ముందు అప్‌లోడ్ చేయండి</string>
+    <string name="health_update2_status">స్థితి: అత్యవసర</string>
+
+    <string name="health_update3_text">కోవిడ్ డోస్ డ్రైవ్ – సెప్టెంబర్ 20, ఎర్నాకూలం</string>
+    <string name="health_update3_status">స్థితి: రాబోయే</string>
+
+    <string name="title_patients">రోగులు</string>
+    <string name="hint_search_patients">రోగులను వెతకండి...</string>
+
+    <string name="patient1_name">రోహిత్ సుక్ల</string>
+    <string name="patient1_gender">లింగం: పురుషుడు</string>
+    <string name="patient1_age">వయసు: 27 సంవత్సరాలు</string>
+    <string name="patient1_last_visit">చివరి సందర్శన: 2 రోజులు క్రితం</string>
+
+    <string name="patient2_name">సోనా ఠాకూర్</string>
+    <string name="patient2_gender">లింగం: స్త్రీ</string>
+    <string name="patient2_age">వయసు: 22 సంవత్సరాలు</string>
+    <string name="patient2_last_visit">చివరి సందర్శన: 5 రోజులు క్రితం</string>
+
+    <string name="patient3_name">ప్రియా వర్మ</string>
+    <string name="patient3_gender">లింగం: స్త్రీ</string>
+    <string name="patient3_age">వయసు: 22 సంవత్సరాలు</string>
+    <string name="patient3_last_visit">చివరి సందర్శన: 15 రోజులు క్రితం</string>
+
+    <string name="patient4_name">అరుణ్</string>
+    <string name="patient4_gender">లింగం: పురుషుడు</string>
+    <string name="patient4_age">వయసు: 25 సంవత్సరాలు</string>
+    <string name="patient4_last_visit">చివరి సందర్శన: ఒక వారం క్రితం</string>
+
+    <string name="worker_profile">పని వంతుడి ప్రొఫైల్</string>
+    <string name="health_card_id">ఆరోగ్య కార్డు ID: HC1234</string>
+
+    <string name="health_card_qr_code">ఆరోగ్య కార్డు QR కోడ్</string>
+
+    <string name="personal_information">వ్యక్తిగత సమాచారం</string>
+    <string name="full_name">పూర్తి పేరు</string>
+    <string name="aadhar_number">ఆధార్ నంబర్</string>
+    <string name="date_of_birth">పుట్టినతేదీ</string>
+    <string name="blood_group">రక్తపు గ్రూపు</string>
+
+    <string name="contact_information">సంప్రదింపు సమాచారం</string>
+    <string name="phone_number">ఫోన్ నంబర్</string>
+    <string name="emergency_contact">త్వ రిత సందేశం</string>
+    <string name="address">చిరునామా</string>
+    <string name="current_work_site">ప్రస్తుతం పనిస్థలం</string>
+
+    <string name="health_information">ఆరోగ్య సమాచారం</string>
+    <string name="allergies">మెడికల్ అలెర్జీలు</string>
+    <string name="none">ఏవీ లేవు</string>
+    <string name="chronic_conditions">దీర్ఘకాలిక వ్యాధులు</string>
+    <string name="last_health_checkup">గత ఆరోగ్య తనిఖీ</string>
+
+    <string name="view_health_records">ఆరోగ్య రికార్డులు చూడండి</string>
+    <string name="schedule_health_checkup">ఆరోగ్య తనిఖీ షెడ్యూల్ చేయండి</string>
+    <string name="update_information">సమాచారాన్ని నవీకరించండి</string>
+
+    <string name="worker_name">రాజేశ్ కుమార్</string>
+    <string name="location_address">కక్కనాద్, ఎర్నాకులం జిల్లా, కేరల</string>
+    <string name="site_name">కోచీ మెట్రో నిర్మాణ స్థలం - ఫేజ్ 2</string>
+
+    <string name="worker_dob">12/05/1985</string>
+    <string name="worker_blood_group">B+</string>
+    <string name="worker_phone">+91 9876543210</string>
+    <string name="worker_emergency_contact">+91 9123456780</string>
+    <string name="worker_health_checkup_date">10/07/2024</string>
+    <string name="chronic_condition_diabetes">డయాబెటిస్ టైపు 2</string>
+
+    <string name="profile">ప్రొఫైల్</string>
+
+    <string name="med_reg_no_label">మెడికల్ రిజిస్ట్రేషన్ నం: DMC12345</string>
+    <string name="doctor_qr_code">డాక్టర్ QR కోడ్</string>
+    <string name="medical_reg_number">మెడికల్ రిజి. నంబర్</string>
+    <string name="specialization">విశేషత</string>
+    <string name="view_appointments">నియామకాలు చూడండి</string>
+    <string name="my_patients">నా రోగులు</string>
+
+    <string name="doctor_name">డా. రాజ్ వీర్ శర్మ</string>
+    <string name="doctor_phone">+91 9876543210</string>
+    <string name="doctor_specialization">కార్డియాలజీ</string>
+
+    <string name="my_records">నా రికార్డులు</string>
+    <string name="search_hint4">ప్రిస్క్రిప్షన్స్, ల్యాబ్ రిపోర్టులు వెతకండి...</string>
+    <string name="lab_report">ల్యాబ్ రిపోర్ట్</string>
+    <string name="doctor_name1">డా. శర్మ</string>
+    <string name="doctor_name2">డా. మెనన్</string>
+    <string name="cholesterol_test">కొలెస్ట్రాల్ పరీక్ష</string>
+    <string name="general_medicine">సాధారణ వైద్యం</string>
+    <string name="orthopedics">ఆర్థోపెడిక్స్</string>
+    <string name="lab">ల్యాబ్</string>
+    <string name="date1">12 ఆగస్టు 2025</string>
+    <string name="date2">02 ఆగస్టు 2025</string>
+    <string name="date3">28 జూలై 2025</string>
+    <string name="download">⬇️</string>
+    <string name="address5">చిరునామా</string>
+    <string name="current_work_site_address">ప్రస్తుత పని స్థల చిరునామా</string>
+
+    <string name="title_help_support">సహాయం మరియు మద్దతు</string>
+    <string name="search_hint5">ఆసుపత్రులు, అత్యవసర నంబర్లు మరియు ఆరోగ్య సూచనల్ని ఒకే చోట కనుగొనండి</string>
+
+    <string name="header_emergency_help">అత్యవసర సహాయం</string>
+    <string name="button_emergency">అత్యవసర బటన్</string>
+
+    <string name="header_nearby_hospitals">జరుగు ఆసుపత్రులు</string>
+    <string name="header_government_hospital">ప్రభుత్వ ఆసుపత్రి</string>
+
+    <string name="hospital1_name">ప్రభుత్వ మెడికల్ కాలేజ్, తిరువనంతపురం</string>
+    <string name="hospital1_address">ఉల్లూర్ రోడ్, తిరువనంతపురం ~2.3 కి.మీ</string>
+
+    <string name="hospital2_name">పొదుపు ఆసుపత్రి, తిరువనంతపురం</string>
+    <string name="hospital2_address">స్థల చిహ్నం సమీపం ~3.8 కి.మీ</string>
+
+    <string name="header_private_hospital">ప్రైవేట్ ఆసుపత్రి</string>
+
+    <string name="hospital3_name">కిమ్స్ హెల్త్, తిరువనంతపురం</string>
+    <string name="hospital3_address">అనయార, తిరువనంతపురం ~6.0 కి.మీ</string>
+
+    <string name="hospital4_name">నిమ్స్ మెడిసిటీ</string>
+    <string name="hospital4_address">నేయ్యాట్టిన్కర, తిరువనంతపురం ~7.0 కి.మీ</string>
+
+    <string name="header_emergency_numbers">అత్యవసర నంబర్లు</string>
+    <string name="ambulance">ఆంబులెన్స్</string>
+    <string name="fire_brigade">ఫైర్ బ్రిగేడ్</string>
+    <string name="police">పోలీస్</string>
+    <string name="button_call_now">ఇప్పుడే కాల్ చేయండి</string>
+
+    <string name="header_health_tutorials">ఆరోగ్య సందేశాలు</string>
+    <string name="health_tutorial_subtitle">ప్రతిరోజూ ఆరోగ్యానికి సులభమైన గైడ్లు</string>
+
+    <string name="bp_tutorial_title">ఇంట్లో రక్తపోటు ఎలా కొలవాలి</string>
+    <string name="bp_tutorial_subtitle">సులభమైన సూచనలతో దశల వారీ గైడ్</string>
+
+    <string name="bs_tutorial_title">గ్లూకోమీటర్‌తో రక్తంలో చక్కెర ఎలా కొలవాలి</string>
+    <string name="bs_tutorial_subtitle">మీ ఇంట్లో చేయగల సులభమైన దశలు</string>
+
+    <string name="button_watch_here">ఇక్కడ వీక్షించండి</string>
+
+    <string name="voice_message_info">
+    మీ వాయిస్ సందేశం సమీప ఆసుపత్రికి నేరుగా పంపబడుతుంది. మీరు మాట్లాడలేకపోయినా మీ స్థానం మరియు వాయిస్ అలర్ట్ స్వয়ంచాలకంగా పంపబడుతుంది
+</string>
+</resources>

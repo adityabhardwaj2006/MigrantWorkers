@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ହେଲ୍ଥଲିଙ୍କ୍</string>
+    <string name="app_tagline">ଆପଣଙ୍କର ପୋର୍ଟେବଲ୍ ସ୍ୱାସ୍ଥ୍ୟ ରେକର୍ଡ ସିଷ୍ଟମ୍</string>
+    <string name="choose_language">ଭାଷା ଚୟନ କରନ୍ତୁ</string>
+    <string name="login_doctor">ଡାକ୍ତର ଭାବରେ ଲଗଇନ୍ କରନ୍ତୁ</string>
+    <string name="login_user">କର୍ମଚାରୀ ଭାବରେ ଲଗଇନ୍ କରନ୍ତୁ</string>
+    <string name="doctor_icon_desc">ଡାକ୍ତର ଆଇକନ୍</string>
+    <string name="user_icon_desc">ଉପଯୋଗକର୍ତ୍ତା ଆଇକନ୍</string>
+    <string name="hint_aadhaar">ଆଧାର ନମ୍ବର</string>
+    <string name="app_logo">ଆପ୍ ଲୋଗୋ</string>
+    <string name="hint_email">ଇମେଲ୍</string>
+    <string name="hint_phone">ଫୋନ୍ ନମ୍ବର</string>
+    <string name="hint_password">ପାସୱାର୍ଡ୍</string>
+    <string name="email_or_phone">ଇମେଲ୍ କିମ୍ବା ଫୋନ୍</string>
+    <string name="password">ପାସୱାର୍ଡ୍</string>
+    <string name="current_work_site_address">ବର୍ତ୍ତମାନ କାର୍ଯ୍ୟସ୍ଥଳ ଠିକଣା</string>
+    <!-- Titles -->
+    <string name="appointments_title">ନିୟୁକ୍ତିଗୁଡିକ</string>
+    <string name="address5">ଠିକଣା</string>
+    <!-- Patient Names -->
+    <string name="patient_shradha">ଶ୍ରାଧା</string>
+    <string name="patient_mohan">ମୋହନ</string>
+    <string name="patient_georgia">ଜର୍ଜିଆ କୁଇନ୍</string>
+    <string name="patient_satyam">ସତ୍ୟମ୍</string>
+
+    <!-- Common Labels -->
+    <string name="follow_up">ଫଲୋ-ଅପ୍</string>
+    <string name="accept">ଗ୍ରହଣ କରନ୍ତୁ</string>
+    <string name="reject">ଅସ୍ୱୀକୃତ କରନ୍ତୁ</string>
+    <string name="in_present">ଉପସ୍ଥିତ</string>
+    <string name="video_call">ଭିଡିଓ କଲ୍</string>
+    <string name="completed">ସମ୍ପୂର୍ଣ୍ଣ</string>
+
+    <!-- Date/Time -->
+    <string name="shradha_datetime">📅 8 ସେପ୍ଟେମ୍ବର | 6pm</string>
+    <string name="mohan_datetime">📅 ଆଜି | 5:30pm</string>
+    <string name="georgia_datetime">📅 ଆଜି | 5:30pm</string>
+    <string name="satyam_datetime">📅 ଆଜି | 5:30pm</string>
+
+    <string name="forgot_password">ପାସୱାର୍ଡ୍ ଭୁଲିଗଲେ?</string>
+    <string name="login">ଲଗଇନ୍</string>
+    <string name="sign_up">ସାଇନ୍ ଅପ୍</string>
+    <string name="or_login_with">କିମ୍ବା ଏହା ସହିତ ଲଗଇନ୍ କରନ୍ତୁ</string>
+    <string name="btn_sign_up">ସାଇନ୍ ଅପ୍</string>
+    <string name="text_already_account">ପୂର୍ବରୁ ଏକ ଖାତା ଅଛି?</string>
+    <string name="btn_sign_in">ସାଇନ୍ ଇନ୍ କରନ୍ତୁ</string>
+
+    <string-array name="specializations">
+        <item>ଆଲର୍ଜିସ୍ଟ / ଇମ୍ୟୁନୋଲୋଜିସ୍ଟ</item>
+        <item>ଏନେସ୍ଥେସିଓଲୋଜିସ୍ଟ</item>
+        <item>କାର୍ଡିଓଲୋଜିସ୍ଟ</item>
+        <item>କାର୍ଡିଓଥୋରାସିକ୍ ସର୍ଜନ୍</item>
+        <item>ଦନ୍ତ ଚିକିତ୍ସକ</item>
+        <item>ଡର୍ମାଟୋଲୋଜିସ୍ଟ</item>
+        <item>ଇଣ୍ଡୋକ୍ରାନ୍ୟୋଲୋଜିସ୍ଟ</item>
+        <item>ଇଂଟି ସ୍ପେସିଆଲିଷ୍ଟ (ଓଟୋଲାରିଙ୍ଗୋଲୋଜିସ୍ଟ)</item>
+        <item>ଗାସ୍ଟ୍ରୋଏଣ୍ଟରୋଲୋଜିସ୍ଟ</item>
+        <item>ଜନେରାଲ୍ ଫିଜିସିଆନ୍</item>
+        <item>ଜନେରାଲ୍ ସର୍ଜନ୍</item>
+        <item>ଜେରିଆଟ୍ରିସିଆନ୍</item>
+        <item>ଗାଇନିକୋଲୋଜିସ୍ଟ / ଓବସ୍ଟେଟ୍ରିସିଆନ୍</item>
+        <item>ହେମାଟୋଲୋଜିସ୍ଟ</item>
+        <item>ହେପାଟୋଲୋଜିସ୍ଟ</item>
+        <item>ଇନ୍ଫେକସିୟସ୍ ଡିଜିଜ୍ ସ୍ପେସିଆଲିଷ୍ଟ</item>
+        <item>ନେଫ୍ରୋଲୋଜିସ୍ଟ</item>
+        <item>ନ୍ୟୁରୋଲୋଜିସ୍ଟ</item>
+        <item>ନ୍ୟୁରୋସର୍ଜନ୍</item>
+        <item>ଅଙ୍କୋଲୋଜିସ୍ଟ</item>
+        <item>ଓଫ୍ଥାଲମୋଲୋଜିସ୍ଟ</item>
+        <item>ଅର୍ଥୋପେଡିକ୍ ସର୍ଜନ୍</item>
+        <item>ପେଡିଆଟ୍ରିସିଆନ୍</item>
+        <item>ପ୍ଲାଷ୍ଟିକ୍ ସର୍ଜନ୍</item>
+        <item>ସାଇକିଆଟ୍ରିସ୍ଟ</item>
+        <item>ପୁଲମୋନୋଲୋଜିସ୍ଟ</item>
+        <item>ରେଡିଓଲୋଜିସ୍ଟ</item>
+        <item>ରେୟୁମାଟୋଲୋଜିସ୍ଟ</item>
+        <item>ସ୍ପୋର୍ଟସ୍ ମେଡିସିନ୍ ସ୍ପେସିଆଲିଷ୍ଟ</item>
+        <item>ୟୁରୋଲୋଜିସ୍ଟ</item>
+        <item>ଭାସ୍କୁଲାର୍ ସର୍ଜନ୍</item>
+    </string-array>
+
+    <string name="app_icon">ଆପ୍ ଆଇକନ୍</string>
+    <string name="hint_full_name">ସମ୍ପୂର୍ଣ୍ଣ ନାମ</string>
+    <string name="hint_medical_reg">ମେଡିକାଲ୍ ରେଜିଷ୍ଟ୍ରେସନ୍ ନମ୍ବର</string>
+    <string name="hint_specialization">ବିଶେଷତା</string>
+    <string name="signup">ସାଇନ୍ ଅପ୍</string>
+    <string name="already_have_account">ପୂର୍ବରୁ ଏକ ଖାତା ଅଛି?</string>
+    <string name="sign_in">ସାଇନ୍ ଇନ୍ କରନ୍ତୁ</string>
+
+    <!-- Header -->
+    <string name="consult_doctor">ଡାକ୍ତର ସହ ପରାମର୍ଶ କରନ୍ତୁ</string>
+    <string name="find_specialist">ଆପଣଙ୍କର ସ୍ପେସିଆଲିଷ୍ଟ୍ ସହଜରେ ଖୋଜନ୍ତୁ</string>
+    <string name="search_hint">ଡାକ୍ତର, ଲକ୍ଷଣ ଖୋଜନ୍ତୁ...</string>
+
+    <!-- Doctor categories -->
+    <string name="general_doctor">ଜନେରାଲ୍ ଡାକ୍ତର</string>
+    <string name="eye_specialist">ଚକ୍ଷୁ ସ୍ପେସିଆଲିଷ୍ଟ</string>
+    <string name="dentist">ଦନ୍ତ ଚିକିତ୍ସକ</string>
+    <string name="orthopedic">ଅର୍ଥୋପେଡିକ୍</string>
+    <string name="child_care">ଶିଶୁ<br/>ସେବା</string>
+    <string name="elderly_care">ବୃଦ୍ଧ<br/>ସେବା</string>
+    <string name="cardiologist">କାର୍ଡିଓଲୋଜିସ୍ଟ</string>
+    <string name="neurologist">ନ୍ୟୁରୋଲୋଜିସ୍ଟ</string>
+
+    <!-- Sections -->
+    <string name="find_doctor_problem">ଆପଣଙ୍କ ସମସ୍ୟା ପାଇଁ ଡାକ୍ତର ଖୋଜନ୍ତୁ</string>
+    <string name="recent_consults">ସମ୍ପ୍ରତିକ ପରାମର୍ଶ</string>
+    <string name="see_all">ସମସ୍ତ ଦେଖନ୍ତୁ ›</string>
+    <string name="recommended_for_you">ଆପଣଙ୍କ ପାଇଁ ସୁପାରିଶ୍ କରାଯାଇଛି</string>
+
+    <!-- Recent doctors -->
+    <string name="doc1_name">ଡା. ରାକେଶ୍ ଶର୍ମା</string>
+    <string name="doc1_specialization">ଜନେରାଲ୍ ଫିଜିସିଆନ୍</string>
+    <string name="doc1_lastconsult">ଶେଷ ପରାମର୍ଶ: 01 ସେପ୍ 2025</string>
+
+    <string name="doc2_name">ଡା. ମୀରା ନାୟର୍</string>
+    <string name="doc2_specialization">ପେଡିଆଟ୍ରିସିଆନ୍</string>
+    <string name="doc2_lastconsult">ଶେଷ ପରାମର୍ଶ: 20 ଅଗଷ୍ଟ 2025</string>
+
+    <!-- Recommended doctors -->
+    <string name="rec1_name">ଡା. ରାଜ୍</string>
+    <string name="rec1_specialization">ଦନ୍ତ ଚିକିତ୍ସକ</string>
+
+    <string name="rec2_name">ଡା. ଅନୁ</string>
+    <string name="rec2_specialization">ଜନେରାଲ୍ ଡାକ୍ତର</string>
+
+    <string name="rec3_name">ଡା. ଦେବ୍</string>
+    <string name="rec3_specialization">ଚକ୍ଷୁ ସ୍ପେସିଆଲିଷ୍ଟ</string>
+    <string name="verified_text">ସମସ୍ତ ଡାକ୍ତର ସତ୍ୟପାଇଁ ପରୀକ୍ଷିତ – ଆପଣଙ୍କର ସ୍ୱାସ୍ଥ୍ୟ ଏକ ଟାପ୍‌ରେ।</string>
+    <string name="new_consult">ନୂତନ ପରାମର୍ଶ</string>
+
+    <string name="welcome">ସ୍ୱାଗତ</string>
+    <string name="username">ରାଜେଶ୍ 👋</string>
+    <string name="search_hint2">ଡାକ୍ତର, ପରୀକ୍ଷା କିମ୍ବା ରେକର୍ଡ ଖୋଜନ୍ତୁ...</string>
+
+    <string name="categories">ଶ୍ରେଣୀଗୁଡିକ</string>
+    <string name="book_lab_test">ଲ୍ୟାବ୍ ପରୀକ୍ଷା ବୁକ୍ କରନ୍ତୁ</string>
+    <string name="medicines">ଔଷଧ</string>
+    <string name="health_plans">ସ୍ୱାସ୍ଥ୍ୟ ପରିକଳ୍ପନା</string>
+    <string name="vaccination">ଟୀକା</string>
+    <string name="emergency">ଆପତ୍କାଳୀନ</string>
+
+    <string name="upcoming_events">ଆସନ୍ତା ସରକାରୀ କାର୍ଯ୍ୟକ୍ରମ</string>
+    <string name="free_health_camp">ମୁକ୍ତ ସ୍ୱାସ୍ଥ୍ୟ କ୍ୟାମ୍ପ୍\nଏହି ସପ୍ତାହ – ଏବେ ଯୋଗ ଦିଅନ୍ତୁ!</string>
+    <string name="book_slot">ଆଜି ଆପଣଙ୍କର ସ୍ଲଟ୍ ବୁକ୍ କରନ୍ତୁ</string>
+    <string name="vaccination_drive">ଟୀକା ଡ୍ରାଇଭ୍\nଆସନ୍ତା ସପ୍ତାହ!</string>
+    <string name="get_dose">ସମୟରେ ଆପଣଙ୍କର ଡୋଜ୍ ନିଅନ୍ତୁ</string>
+
+    <string name="recent_records">ସମ୍ପ୍ରତିକ ରେକର୍ଡ</string>
+    <string name="prescription">ପ୍ରେସ୍କ୍ରିପ୍ସନ୍</string>
+    <string name="appointment">ନିୟୁକ୍ତି</string>
+
+    <string name="doctor_sharma">ଡା. ଶର୍ମା</string>
+    <string name="doctor_menon">ଡା. ମେନନ୍</string>
+    <string name="prescription_details">12 ଅଗଷ୍ଟ 2025 | ଜନେରାଲ୍ ମେଡିସିନ୍</string>
+    <string name="appointment_details">02 ଅଗଷ୍ଟ 2025 | ଅର୍ଥୋପେଡିକ୍ସ</string>
+
+    <string name="health_reminders">ସ୍ୱାସ୍ଥ୍ୟ ସ୍ମରକ</string>
+    <string name="reminder_bp">ରକ୍ତଚାପ ଔଷଧ ପୁନଃପୂରଣ ଆବଶ୍ୟକ</string>
+    <string name="reminder_checkup">ସାଧାରଣ ଚେକଅପ୍ ସମ୍ପୂର୍ଣ୍ଣ – 01 ସେପ୍ଟ</string>
+    <string name="reminder_polio">ପୋଲିଓ ବୁଷ୍ଟର ଡୋଜ୍ 15 ସେପ୍ଟ ରେ ଡ୍ୟୁ</string>
+
+    <!-- Top Bar -->
+    <string name="welcome_text">ସ୍ୱାଗତ</string>
+    <string name="username_text">ଡା. ରାଜବୀର୍ 👋</string>
+    <string name="search_hint3">ଡାକ୍ତର, ପରୀକ୍ଷା କିମ୍ବା ରେକର୍ଡ ଖୋଜନ୍ତୁ...</string>
+
+    <!-- Categories -->
+    <string name="categories_label">ଶ୍ରେଣୀଗୁଡିକ</string>
+    <string name="prescriptions_text">ପ୍ରେସ୍କ୍ରିପ୍ସନ୍</string>
+    <string name="reports_text">ରିପୋର୍ଟ୍</string>
+    <string name="health_updates_text">ସ୍ୱାସ୍ଥ୍ୟ ସୂଚନା</string>
+    <string name="emergency_alerts_text">ଆପତ୍କାଳୀନ ସତର୍କତା</string>
+
+    <!-- Upcoming Appointments -->
+    <string name="upcoming_appointments">ଆସନ୍ତା ନିୟୁକ୍ତିଗୁଡିକ</string>
+    <string name="appointment1_name">ରେମା ଶର୍ମା</string>
+    <string name="appointment1_time">ଆଜି | 5:30pm</string>
+    <string name="appointment1_mode">ଭିଡିଓ କଲ୍</string>
+
+    <string name="appointment2_name">ଡା. ଅଜୟ୍ ମେନନ୍</string>
+    <string name="appointment2_time">କାଲି | 10:00am</string>
+    <string name="appointment2_mode">ସାକ୍ଷାତ୍କାର</string>
+
+    <string name="appointment3_name">ପ୍ରିୟା ବର୍ମା</string>
+    <string name="appointment3_time">ସୋମବାର | 2:45pm</string>
+    <string name="appointment3_mode">ହୋମ୍ ଭିଜିଟ୍</string>
+
+    <!-- Health Updates -->
+    <string name="health_updates_title">ସ୍ୱାସ୍ଥ୍ୟ ସୂଚନା</string>
+    <string name="health_updates_status">1 ଆସନ୍ତା | 2 ତତ୍କାଳ | 1 ସମ୍ପୂର୍ଣ୍ଣ</string>
+
+    <string name="health_update1_text">ଟୀକା ଡ୍ରାଇଭ୍ – 12 ସେପ୍ଟ, କୋଚି</string>
+    <string name="health_update1_status">ସ୍ଥିତି: ତତ୍କାଳ</string>
+
+    <string name="health_update2_text">10 ସେପ୍ଟ ପୂର୍ବରୁ ରୋଗୀ TB ରିପୋର୍ଟ ଅପଲୋଡ୍ କରନ୍ତୁ</string>
+    <string name="health_update2_status">ସ୍ଥିତି: ତତ୍କାଳ</string>
+
+    <string name="health_update3_text">COVID ଡୋଜ୍ ଡ୍ରାଇଭ୍ – 20 ସେପ୍ଟ, ଏର୍ଣାକୁଲମ୍</string>
+    <string name="health_update3_status">ସ୍ଥିତି: ଆସନ୍ତା</string>
+
+    <!-- Top Bar -->
+    <string name="title_patients">ରୋଗୀମାନେ</string>
+    <string name="hint_search_patients">ରୋଗୀ ଖୋଜନ୍ତୁ...</string>
+
+    <!-- Patient 1 -->
+    <string name="patient1_name">ରୋହିତ୍ ସୁକ୍ଲା</string>
+    <string name="patient1_gender">ଲିଙ୍ଗ: ପୁରୁଷ</string>
+    <string name="patient1_age">ବୟସ: 27 ବର୍ଷ</string>
+    <string name="patient1_last_visit">ଶେଷ ଦର୍ଶନ: 2 ଦିନ ପূର୍ବରୁ</string>
+
+    <!-- Patient 2 -->
+    <string name="patient2_name">ସୋନା ଥାକୁର</string>
+    <string name="patient2_gender">ଲିଙ୍ଗ: ମହିଳା</string>
+    <string name="patient2_age">ବୟସ: 22 ବର୍ଷ</string>
+    <string name="patient2_last_visit">ଶେଷ ଦର୍ଶନ: 5 ଦିନ ପূର୍ବରୁ</string>
+
+    <!-- Patient 3 -->
+    <string name="patient3_name">ପ୍ରିୟା ବର୍ମା</string>
+    <string name="patient3_gender">ଲିଙ୍ଗ: ମହିଳା</string>
+    <string name="patient3_age">ବୟସ: 22 ବର୍ଷ</string>
+    <string name="patient3_last_visit">ଶେଷ ଦର୍ଶନ: 15 ଦିନ ପূର୍ବରୁ</string>
+
+    <!-- Patient 4 -->
+    <string name="patient4_name">ଅରୁଣ୍</string>
+    <string name="patient4_gender">ଲିଙ୍ଗ: ପୁରୁଷ</string>
+    <string name="patient4_age">ବୟସ: 25 ବର୍ଷ</string>
+    <string name="patient4_last_visit">ଶେଷ ଦର୍ଶନ: 1 ସପ୍ତାହ ପୂର୍ବରୁ</string>
+
+    <!-- Profile Header -->
+    <string name="worker_profile">କର୍ମଚାରୀ ପ୍ରୋଫାଇଲ୍</string>
+    <string name="health_card_id">ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଡ୍ ID: HC1234</string>
+
+    <!-- QR Code -->
+    <string name="health_card_qr_code">ସ୍ୱାସ୍ଥ୍ୟ କାର୍ଡ୍ QR କୋଡ୍</string>
+
+    <!-- Personal Info Section -->
+    <string name="personal_information">ବ୍ୟକ୍ତିଗତ ସୂଚନା</string>
+    <string name="full_name">ସମ୍ପୂର୍ଣ୍ଣ ନାମ</string>
+    <string name="aadhar_number">ଆଧାର ନମ୍ବର</string>
+    <string name="date_of_birth">ଜନ୍ମ ତାରିଖ</string>
+    <string name="blood_group">ରକ୍ତ ଗୋଷ୍ଠୀ</string>
+
+    <!-- Contact Info Section -->
+    <string name="contact_information">ସଂପର୍କ ସୂଚନା</string>
+    <string name="phone_number">ଫୋନ୍ ନମ୍ବର</string>
+    <string name="emergency_contact">ଆପତ୍କାଳୀନ ସଂପର୍କ</string>
+    <string name="address">ଠିକଣା</string>
+    <string name="current_work_site">ବର୍ତ୍ତମାନ କାର୍ଯ୍ୟସ୍ଥଳ</string>
+
+    <!-- Health Info Section -->
+    <string name="health_information">ସ୍ୱାସ୍ଥ୍ୟ ସୂଚନା</string>
+    <string name="allergies">ଏଲର୍ଜି</string>
+    <string name="none">କିଛି ନାହିଁ</string>
+    <string name="chronic_conditions">ଦୀର୍ଘକାଳୀନ ସ୍ଥିତି</string>
+    <string name="last_health_checkup">ଶେଷ ସ୍ୱାସ୍ଥ୍ୟ ଚେକଅପ୍</string>
+
+    <!-- Buttons -->
+    <string name="view_health_records">ସ୍ୱାସ୍ଥ୍ୟ ରେକର୍ଡ ଦେଖନ୍ତୁ</string>
+    <string name="schedule_health_checkup">ସ୍ୱାସ୍ଥ୍ୟ ଚେକଅପ୍ ନିର୍ଦ୍ଧାରଣ କରନ୍ତୁ</string>
+    <string name="update_information">ସୂଚନା ଅଦ୍ୟତନ କରନ୍ତୁ</string>
+
+    <string name="worker_name">ରାଜେଶ୍ କୁମାର</string>
+    <string name="location_address">କକାନାଡ୍, ଏର୍ଣାକୁଲମ୍ ଜିଲ୍ଲା, କେରଳ</string>
+    <string name="site_name">କୋଚି ମେଟ୍ରୋ କନଷ୍ଟ୍ରକସନ୍ ସାଇଟ୍ - ଫେଜ୍ 2</string>
+
+    <string name="worker_dob">12/05/1985</string>
+    <string name="worker_blood_group">B+</string>
+    <string name="worker_phone">+91 9876543210</string>
+    <string name="worker_emergency_contact">+91 9123456780</string>
+    <string name="worker_health_checkup_date">10/07/2024</string>
+    <string name="chronic_condition_diabetes">ଡାୟାବେଟିସ୍ ଟାଇପ୍ 2</string>
+
+    <string name="profile">ପ୍ରୋଫାଇଲ୍</string>
+
+    <string name="med_reg_no_label">ମେଡ୍ ରେଜିଷ୍ଟ୍ ନମ୍ବର: DMC12345</string>
+    <string name="doctor_qr_code">ଡାକ୍ତର QR କୋଡ୍</string>
+    <string name="medical_reg_number">ମେଡିକାଲ୍ ରେଜିଷ୍ଟ୍ ନମ୍ବର</string>
+    <string name="specialization">ବିଶେଷତା</string>
+    <string name="view_appointments">ନିୟୁକ୍ତିଗୁଡିକ ଦେଖନ୍ତୁ</string>
+    <string name="my_patients">ମୋ ରୋଗୀମାନେ</string>
+
+    <!-- Example Data -->
+    <string name="doctor_name">ଡା. ରାଜବୀର୍ ଶର୍ମା</string>
+    <string name="doctor_phone">+91 9876543210</string>
+    <string name="doctor_specialization">କାର୍ଡିଓଲୋଜି</string>
+
+    <string name="my_records">ମୋର ରେକର୍ଡ</string>
+    <string name="search_hint4">ପ୍ରେସ୍କ୍ରିପ୍ସନ୍, ଲ୍ୟାବ୍ ରିପୋର୍ଟ୍ ଖୋଜନ୍ତୁ...</string>
+    <string name="lab_report">ଲ୍ୟାବ୍ ରିପୋର୍ଟ୍</string>
+    <string name="doctor_name1">ଡା. ଶର୍ମା</string>
+    <string name="doctor_name2">ଡା. ମେନନ୍</string>
+    <string name="cholesterol_test">କଲେଷ୍ଟେରଲ୍ ପରୀକ୍ଷା</string>
+    <string name="general_medicine">ଜନେରାଲ୍ ମେଡିସିନ୍</string>
+    <string name="orthopedics">ଅର୍ଥୋପେଡିକ୍ସ</string>
+    <string name="lab">ଲ୍ୟାବ୍</string>
+    <string name="date1">12 ଅଗଷ୍ଟ 2025</string>
+    <string name="date2">02 ଅଗଷ୍ଟ 2025</string>
+    <string name="date3">28 ଜୁଲାଇ 2025</string>
+    <string name="download">⬇️</string>
+
+    <string name="title_help_support">ସାହାଯ୍ୟ &amp; ସମର୍ଥନ</string>
+    <string name="search_hint5">ହସ୍ପିଟାଲ୍, ଆପତ୍କାଳୀନ ନମ୍ବର ଏବଂ ସ୍ୱାସ୍ଥ୍ୟ ଟିପ୍ସ ଏକ ସ୍ଥାନରେ ଖୋଜନ୍ତୁ</string>
+
+    <string name="header_emergency_help">ଆପତ୍କାଳୀନ ସହାୟତା</string>
+    <string name="button_emergency">ଆପତ୍କାଳୀନ ବଟନ୍</string>
+
+    <string name="header_nearby_hospitals">ନିକଟତମ ହସ୍ପିଟାଲ୍</string>
+    <string name="header_government_hospital">ସରକାରୀ ହସ୍ପିଟାଲ୍</string>
+
+    <string name="hospital1_name">ଗଭର୍ମେଣ୍ଟ ମେଡିକାଲ୍ କଲେଜ୍,&#10;ଥିରୁବନନ୍ଥପୁରମ୍</string>
+    <string name="hospital1_address">ଉଲ୍ଲୂର୍ ରୋଡ୍, ତ୍ରିଭୁବନ୍ଦ୍ରମ୍&#10;~2.3 କିମି ଦୂର</string>
+
+    <string name="hospital2_name">ଜନରାଲ୍ ହସ୍ପିଟାଲ୍, ତ୍ରିଭୁବନ୍ଦ୍ରମ୍</string>
+    <string name="hospital2_address">ସ୍ଟାଚୁ ଜଙ୍କସନ୍ ନିକଟରେ&#10;~3.8 କିମି ଦୂର</string>
+
+    <string name="header_private_hospital">ନିଜୀ ହସ୍ପିଟାଲ୍</string>
+
+    <string name="hospital3_name">କିଏମ୍‌ଏସ୍ ହେଲ୍ଥ୍,&#10;ତ୍ରିଭୁବନ୍ଦ୍ରମ୍</string>
+    <string name="hospital3_address">ଆନୟାରା, ତ୍ରିଭୁବନ୍ଦ୍ରମ୍&#10;~6.0 କିମି ଦୂର</string>
+
+    <string name="hospital4_name">ନିମ୍ସ୍ ମେଡିସିଟି</string>
+    <string name="hospital4_address">ନେୟ୍ୟାଟିଙ୍କରା, ତ୍ରିଭୁବନ୍ଦ୍ରମ୍&#10;~7.0 କିମି ଦୂର</string>
+
+    <string name="header_emergency_numbers">ଆପତ୍କାଳୀନ ନମ୍ବର</string>
+    <string name="ambulance">ଆମ୍ବୁଲାନ୍ସ</string>
+    <string name="fire_brigade">ଅଗ୍ନିଶମନ ବ୍ରିଗେଡ୍</string>
+    <string name="police">ପୋଲିସ୍</string>
+    <string name="button_call_now">ଏବେ କଲ୍ କରନ୍ତୁ</string>
+
+    <string name="header_health_tutorials">ସ୍ୱାସ୍ଥ୍ୟ ଟ୍ୟୁଟୋରିୟଲ୍</string>
+    <string name="health_tutorial_subtitle">ଦৈନନ୍ଦିନ ସ୍ୱାସ୍ଥ୍ୟ ପାଇଁ ସରଳ ଗାଇଡ୍</string>
+
+    <string name="bp_tutorial_title">ଘରେ କିପରି ରକ୍ତଚାପ ମାପିବେ</string>
+    <string name="bp_tutorial_subtitle">ସରଳ ପଦକ୍ଷେପ ସହିତ ଧାପ ଧାପ ଗାଇଡ୍</string>
+
+    <string name="bs_tutorial_title">ଗ୍ଲୁକୋମିଟର୍ ସହିତ କିପରି ରକ୍ତ ସିନ୍ଧୁର ମାପ କରିବେ</string>
+    <string name="bs_tutorial_subtitle">ଘରେ ସହଜ ପଦକ୍ଷେପରେ କରିପାରିବେ</string>
+
+    <string name="button_watch_here">ଏଠାରେ ଦେଖନ୍ତୁ</string>
+
+    <string name="voice_message_info">
+        ସିଧାସଳଖ ଭିନ୍ନ ହସ୍ପିଟାଲ୍କୁ ଆପଣଙ୍କର ଭୂଷଣ ସନ୍ଦେଶ ପଠାଯିବ। ଯଦି ଆପଣ କଥାହେବାକୁ ସକ୍ଷମ ନୁହଁଁ, ତେବେ ଆପଣଙ୍କର ଅବସ୍ଥାନ ଏବଂ ଭୋଇସ୍ ସତର୍କତା ସ୍ୱୟଂଚାଳିତ ଭାବରେ ପଠାଯିବ।
+    </string>
+
+</resources>

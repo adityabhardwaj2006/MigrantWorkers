@@ -1,0 +1,978 @@
+{
+  "info": {
+    "name": "Migrant Health Record App API",
+    "description": "Complete API collection for Migrant Health Record App - HealthLinK",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{authToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000/api",
+      "type": "string"
+    },
+    {
+      "key": "authToken",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"John\",\n  \"lastName\": \"Doe\",\n  \"email\": \"john.doe@example.com\",\n  \"phone\": \"9876543210\",\n  \"password\": \"SecurePass123\",\n  \"dateOfBirth\": \"1990-01-15\",\n  \"gender\": \"male\",\n  \"userType\": \"worker\",\n  \"address\": {\n    \"city\": \"Mumbai\",\n    \"state\": \"Maharashtra\",\n    \"pincode\": \"400001\"\n  },\n  \"emergencyContact\": {\n    \"name\": \"Jane Doe\",\n    \"phone\": \"9876543211\",\n    \"relationship\": \"spouse\"\n  },\n  \"workerInfo\": {\n    \"occupation\": \"Construction Worker\",\n    \"employerName\": \"ABC Construction Ltd\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/register",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "register"]
+            }
+          }
+        },
+        {
+          "name": "Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "    const response = pm.response.json();",
+                  "    if (response.success && response.token) {",
+                  "        pm.collectionVariables.set('authToken', response.token);",
+                  "    }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"john.doe@example.com\",\n  \"password\": \"SecurePass123\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "login"]
+            }
+          }
+        },
+        {
+          "name": "Get Current User",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "me"]
+            }
+          }
+        },
+        {
+          "name": "Update User Details",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"John Updated\",\n  \"lastName\": \"Doe Updated\",\n  \"address\": {\n    \"city\": \"Delhi\",\n    \"state\": \"Delhi\",\n    \"pincode\": \"110001\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/updatedetails",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "updatedetails"]
+            }
+          }
+        },
+        {
+          "name": "Update Password",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"currentPassword\": \"SecurePass123\",\n  \"newPassword\": \"NewSecurePass123\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/updatepassword",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "updatepassword"]
+            }
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "logout"]
+            }
+          }
+        },
+        {
+          "name": "Forgot Password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"john.doe@example.com\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/forgotpassword",
+              "host": ["{{baseUrl}}"],
+              "path": ["auth", "forgotpassword"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Doctors",
+      "item": [
+        {
+          "name": "Create Doctor",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Dr. Sarah\",\n  \"lastName\": \"Johnson\",\n  \"email\": \"sarah.johnson@example.com\",\n  \"phone\": \"9876543212\",\n  \"password\": \"DoctorPass123\",\n  \"dateOfBirth\": \"1985-03-20\",\n  \"gender\": \"female\",\n  \"address\": {\n    \"city\": \"Bangalore\",\n    \"state\": \"Karnataka\",\n    \"pincode\": \"560001\"\n  },\n  \"emergencyContact\": {\n    \"name\": \"Mike Johnson\",\n    \"phone\": \"9876543213\",\n    \"relationship\": \"spouse\"\n  },\n  \"licenseNumber\": \"KA12345\",\n  \"specialization\": \"General Medicine\",\n  \"experience\": 8,\n  \"qualifications\": [\n    {\n      \"degree\": \"MBBS\",\n      \"institution\": \"Bangalore Medical College\",\n      \"year\": 2010\n    }\n  ],\n  \"hospitalAffiliations\": [\n    {\n      \"name\": \"Apollo Hospital\",\n      \"address\": \"Bangalore\",\n      \"position\": \"Senior Doctor\"\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/doctors",
+              "host": ["{{baseUrl}}"],
+              "path": ["doctors"]
+            }
+          }
+        },
+        {
+          "name": "Get All Doctors",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/doctors?page=1&limit=10&specialization=Cardiology",
+              "host": ["{{baseUrl}}"],
+              "path": ["doctors"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "specialization",
+                  "value": "Cardiology"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Doctor by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/doctors/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["doctors", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "DOCTOR_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Doctor",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"specialization\": \"Cardiology\",\n  \"experience\": 10\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/doctors/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["doctors", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "DOCTOR_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Doctor's Patients",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/doctors/:id/patients",
+              "host": ["{{baseUrl}}"],
+              "path": ["doctors", ":id", "patients"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "DOCTOR_ID_HERE"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users (Workers)",
+      "item": [
+        {
+          "name": "Create User (Worker)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"firstName\": \"Raj\",\n  \"lastName\": \"Kumar\",\n  \"email\": \"raj.kumar@example.com\",\n  \"phone\": \"9876543214\",\n  \"password\": \"WorkerPass123\",\n  \"dateOfBirth\": \"1992-07-10\",\n  \"gender\": \"male\",\n  \"address\": {\n    \"city\": \"Chennai\",\n    \"state\": \"Tamil Nadu\",\n    \"pincode\": \"600001\"\n  },\n  \"emergencyContact\": {\n    \"name\": \"Priya Kumar\",\n    \"phone\": \"9876543215\",\n    \"relationship\": \"sister\"\n  },\n  \"occupation\": \"Factory Worker\",\n  \"employerName\": \"XYZ Industries\",\n  \"workLocation\": \"Chennai Industrial Area\",\n  \"workPermitNumber\": \"WP123456\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": ["{{baseUrl}}"],
+              "path": ["users"]
+            }
+          }
+        },
+        {
+          "name": "Get All Users",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/users?page=1&limit=10&search=Raj",
+              "host": ["{{baseUrl}}"],
+              "path": ["users"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "search",
+                  "value": "Raj"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get User by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/users/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["users", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "USER_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"occupation\": \"Senior Factory Worker\",\n  \"workLocation\": \"Chennai Industrial Area - Building A\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["users", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "USER_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete User",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/users/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["users", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "USER_ID_HERE"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Appointments",
+      "item": [
+        {
+          "name": "Create Appointment",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"appointmentDate\": \"2024-02-15\",\n  \"appointmentTime\": \"10:30\",\n  \"appointmentType\": \"general_consultation\",\n  \"reason\": \"Regular health checkup\",\n  \"priority\": \"medium\",\n  \"location\": {\n    \"type\": \"hospital\",\n    \"name\": \"Apollo Hospital\",\n    \"address\": \"Bangalore\"\n  },\n  \"doctorId\": \"DOCTOR_ID_HERE\",\n  \"patientId\": \"PATIENT_ID_HERE\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/appointments",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments"]
+            }
+          }
+        },
+        {
+          "name": "Get All Appointments",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/appointments?page=1&limit=10&startDate=2024-01-01&endDate=2024-12-31",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "startDate",
+                  "value": "2024-01-01"
+                },
+                {
+                  "key": "endDate",
+                  "value": "2024-12-31"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Appointment by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/appointments/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "APPOINTMENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Appointment",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"appointmentTime\": \"11:00\",\n  \"reason\": \"Updated reason for appointment\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/appointments/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "APPOINTMENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Accept Appointment",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/appointments/:id/accept",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments", ":id", "accept"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "APPOINTMENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Reject Appointment",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/appointments/:id/reject",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments", ":id", "reject"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "APPOINTMENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cancel Appointment",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/appointments/:id/cancel",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments", ":id", "cancel"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "APPOINTMENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Complete Appointment",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/appointments/:id/complete",
+              "host": ["{{baseUrl}}"],
+              "path": ["appointments", ":id", "complete"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "APPOINTMENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health Records",
+      "item": [
+        {
+          "name": "Create Health Record",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"recordType\": \"general_checkup\",\n  \"title\": \"Annual Health Checkup\",\n  \"description\": \"Complete health assessment including blood tests and physical examination\",\n  \"recordDate\": \"2024-01-15\",\n  \"healthcareProvider\": {\n    \"name\": \"Dr. Sarah Johnson\",\n    \"type\": \"doctor\",\n    \"contact\": \"sarah.johnson@example.com\"\n  },\n  \"patientId\": \"PATIENT_ID_HERE\",\n  \"vitalSigns\": {\n    \"bloodPressure\": \"120/80\",\n    \"heartRate\": 72,\n    \"temperature\": 98.6,\n    \"weight\": 70,\n    \"height\": 170\n  },\n  \"diagnosis\": [\n    {\n      \"condition\": \"Healthy\",\n      \"severity\": \"normal\",\n      \"notes\": \"All parameters within normal range\"\n    }\n  ],\n  \"medications\": [\n    {\n      \"name\": \"Multivitamin\",\n      \"dosage\": \"1 tablet daily\",\n      \"duration\": \"30 days\"\n    }\n  ],\n  \"attachments\": [\n    {\n      \"type\": \"lab_report\",\n      \"url\": \"https://example.com/lab-report.pdf\",\n      \"description\": \"Blood test results\"\n    }\n  ]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/health-records",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records"]
+            }
+          }
+        },
+        {
+          "name": "Get All Health Records",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health-records?page=1&limit=10&startDate=2024-01-01&endDate=2024-12-31",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "startDate",
+                  "value": "2024-01-01"
+                },
+                {
+                  "key": "endDate",
+                  "value": "2024-12-31"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Patient Health Records",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health-records/patient/:patientId?page=1&limit=10",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records", "patient", ":patientId"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ],
+              "variable": [
+                {
+                  "key": "patientId",
+                  "value": "PATIENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Health Record by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health-records/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "HEALTH_RECORD_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Health Record Stats",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health-records/stats/:patientId",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records", "stats", ":patientId"],
+              "variable": [
+                {
+                  "key": "patientId",
+                  "value": "PATIENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Health Record",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"description\": \"Updated description of the health record\",\n  \"vitalSigns\": {\n    \"bloodPressure\": \"118/78\",\n    \"heartRate\": 70\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/health-records/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "HEALTH_RECORD_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Delete Health Record",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/health-records/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "HEALTH_RECORD_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Share Health Record",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": \"USER_ID_TO_SHARE_WITH\",\n  \"permissions\": [\"read\"]\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/health-records/:id/share",
+              "host": ["{{baseUrl}}"],
+              "path": ["health-records", ":id", "share"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "HEALTH_RECORD_ID_HERE"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Consultations",
+      "item": [
+        {
+          "name": "Create Consultation",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"consultationType\": \"initial_consultation\",\n  \"chiefComplaint\": \"Chest pain and shortness of breath\",\n  \"historyOfPresentIllness\": \"Patient reports chest pain for the past 2 days, worsens with physical activity\",\n  \"patientId\": \"PATIENT_ID_HERE\",\n  \"doctorId\": \"DOCTOR_ID_HERE\",\n  \"appointmentId\": \"APPOINTMENT_ID_HERE\",\n  \"assessment\": {\n    \"primaryDiagnosis\": {\n      \"condition\": \"Angina\",\n      \"severity\": \"moderate\",\n      \"notes\": \"Requires further investigation\"\n    },\n    \"differentialDiagnosis\": [\n      \"Myocardial Infarction\",\n      \"Gastroesophageal Reflux Disease\"\n    ]\n  },\n  \"plan\": {\n    \"medications\": [\n      {\n        \"name\": \"Aspirin\",\n        \"dosage\": \"75mg daily\",\n        \"duration\": \"Lifelong\"\n      }\n    ],\n    \"followUp\": {\n      \"date\": \"2024-02-20\",\n      \"reason\": \"Review symptoms and medication response\"\n    },\n    \"recommendations\": [\n      \"ECG\",\n      \"Stress Test\",\n      \"Blood Tests\"\n    ]\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/consultations",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations"]
+            }
+          }
+        },
+        {
+          "name": "Get All Consultations",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/consultations?page=1&limit=10&startDate=2024-01-01&endDate=2024-12-31",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                },
+                {
+                  "key": "startDate",
+                  "value": "2024-01-01"
+                },
+                {
+                  "key": "endDate",
+                  "value": "2024-12-31"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Patient Consultations",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/consultations/patient/:patientId?page=1&limit=10",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", "patient", ":patientId"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ],
+              "variable": [
+                {
+                  "key": "patientId",
+                  "value": "PATIENT_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Consultation by ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/consultations/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "CONSULTATION_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Get Consultation Summary",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/consultations/:id/summary",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", ":id", "summary"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "CONSULTATION_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Consultation",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"historyOfPresentIllness\": \"Updated history with additional symptoms\",\n  \"assessment\": {\n    \"primaryDiagnosis\": {\n      \"condition\": \"Stable Angina\",\n      \"severity\": \"mild\"\n    }\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/consultations/:id",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", ":id"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "CONSULTATION_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Complete Consultation",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/consultations/:id/complete",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", ":id", "complete"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "CONSULTATION_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Cancel Consultation",
+          "request": {
+            "method": "PUT",
+            "url": {
+              "raw": "{{baseUrl}}/consultations/:id/cancel",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", ":id", "cancel"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "CONSULTATION_ID_HERE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Add Prescription",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"medications\": [\n    {\n      \"name\": \"Metformin\",\n      \"dosage\": \"500mg twice daily\",\n      \"duration\": \"30 days\",\n      \"instructions\": \"Take with food\"\n    }\n  ],\n  \"notes\": \"Monitor blood sugar levels regularly\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/consultations/:id/prescription",
+              "host": ["{{baseUrl}}"],
+              "path": ["consultations", ":id", "prescription"],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "CONSULTATION_ID_HERE"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health Check",
+      "item": [
+        {
+          "name": "API Health Check",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:5000/health",
+              "host": ["localhost"],
+              "port": "5000",
+              "path": ["health"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
